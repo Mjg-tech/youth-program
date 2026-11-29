@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-11-28T14:29:49Z",
+  "last_refresh": "2026-11-29T14:31:27Z",
   "counts": {
     "total": 79,
     "archived": 28,
@@ -43,12 +43,13 @@
       "mcw-global-young-leaders-fellowship-2027"
     ],
     "3": [
+      "jim-leech-mastercard-foundation-fellowship-2027"
+    ],
+    "1": [
       "alu-mastercard-foundation-scholars-january-2027",
-      "jim-leech-mastercard-foundation-fellowship-2027",
       "ned-hurford-youth-fellows-2027",
       "wff-youth-policy-board-2027-2028"
-    ],
-    "1": []
+    ]
   },
   "watch": {
     "checked": 67,
