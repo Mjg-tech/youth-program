@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-11-29T14:31:27Z",
+  "last_refresh": "2026-11-30T17:23:43Z",
   "counts": {
-    "total": 79,
-    "archived": 28,
+    "total": 76,
+    "archived": 33,
     "by_status": {
-      "OPEN": 17,
+      "OPEN": 19,
       "CLOSING SOON": 5,
       "UPCOMING": 32,
-      "DEADLINE PASSED": 12,
+      "DEADLINE PASSED": 7,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -16,21 +16,21 @@
       "Paid": 3,
       "Fully Funded": 6,
       "Substantially Funded": 2,
-      "Partially Funded": 7,
-      "Travel Funded": 4,
+      "Partially Funded": 6,
+      "Travel Funded": 3,
       "Participation Funded": 4,
       "Free": 8,
       "Unpaid": 3,
       "Self Funded": 0,
-      "Funding Unclear": 42
+      "Funding Unclear": 41
     },
     "by_verification": {
-      "VERIFIED": 32,
-      "PARTIALLY VERIFIED": 38,
+      "VERIFIED": 28,
+      "PARTIALLY VERIFIED": 39,
       "NEEDS VERIFICATION": 9
     },
     "in_kinshasa": 17,
-    "remote": 21,
+    "remote": 20,
     "fee_required": 5
   },
   "deadline_buckets": {
@@ -39,21 +39,20 @@
       "internet-society-fellowship-2027"
     ],
     "14": [],
-    "7": [
-      "mcw-global-young-leaders-fellowship-2027"
-    ],
+    "7": [],
     "3": [
-      "jim-leech-mastercard-foundation-fellowship-2027"
+      "mcw-global-young-leaders-fellowship-2027"
     ],
     "1": [
       "alu-mastercard-foundation-scholars-january-2027",
+      "jim-leech-mastercard-foundation-fellowship-2027",
       "ned-hurford-youth-fellows-2027",
       "wff-youth-policy-board-2027-2028"
     ]
   },
   "watch": {
-    "checked": 67,
-    "ok": 63,
+    "checked": 64,
+    "ok": 60,
     "blocked_or_unreachable": 4,
     "dead": 0
   },
@@ -79,7 +78,7 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-11-27",
+      "since": "2026-11-30",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {

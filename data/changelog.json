@@ -2,6 +2,46 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-11-30",
+      "id": "cmu-africa-ai-certificate-2027",
+      "title": "CMU-Africa Certificate in Artificial Intelligence for Africa (cohort starting January 2027)",
+      "field": "(cycle closed)",
+      "old": "2026-11-15",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "d-prize-challenge-2026-2027",
+      "title": "D-Prize Challenge 2026/2027",
+      "field": "(archived)",
+      "old": "2026-11-15",
+      "new": "archive"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "itu-gender-champions-programme-2027",
+      "title": "ITU Gender Champions Programme 2027",
+      "field": "(archived)",
+      "old": "2026-11-15",
+      "new": "archive"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "novartis-next-generation-scientist-2027",
+      "title": "Next Generation Scientist Program 2027 (Novartis and University of Basel)",
+      "field": "(cycle closed)",
+      "old": "2026-11-15",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "undp-internship-development-as-defense-home-based-2026",
+      "title": "UNDP home-based internship: Development as Defense (stakeholder mapping, partnerships and financing)",
+      "field": "(archived)",
+      "old": "2026-11-15",
+      "new": "archive"
+    },
+    {
       "date": "2026-11-26",
       "id": "dalai-lama-fellows-2027",
       "title": "Dalai Lama Fellows Program (2027-2028)",
@@ -4539,46 +4579,6 @@
       "field": "(archived)",
       "old": "2026-06-26",
       "new": "archive"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "aspire-leaders-program-2026-cohort-4",
-      "title": "Aspire Leaders Program (2026 Cohort 4)",
-      "field": "(new record)",
-      "old": null,
-      "new": "added"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "dalai-lama-fellows-2027",
-      "title": "Dalai Lama Fellows Program (2027-2028)",
-      "field": "(new record)",
-      "old": null,
-      "new": "added"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "global-leadership-challenge-2026",
-      "title": "Global Leadership Challenge 2026",
-      "field": "(new record)",
-      "old": null,
-      "new": "added"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "mandela-washington-fellowship-2027",
-      "title": "Mandela Washington Fellowship for Young African Leaders 2027",
-      "field": "(new record)",
-      "old": null,
-      "new": "added"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "one-young-world-leading-scholarship-2026",
-      "title": "One Young World Leading Scholarship 2026",
-      "field": "(new record)",
-      "old": null,
-      "new": "added"
     }
   ]
 }

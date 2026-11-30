@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "programs": [
     {
       "id": "koica-youth-leaders-programme-2026-2027",
@@ -3182,6 +3182,578 @@
       ],
       "archive_id": "dalai-lama-fellows-2027@2026-11-11",
       "archived_on": "2026-11-26"
+    },
+    {
+      "id": "cmu-africa-ai-certificate-2027",
+      "title": "CMU-Africa Certificate in Artificial Intelligence for Africa (cohort starting January 2027)",
+      "organization": "Carnegie Mellon University Africa (CMU-Africa)",
+      "overview": "Reported by secondary sources: a six-course online certificate in applied artificial intelligence for the African context, with 14-15 lessons per course, digital badges per course and a verifiable certificate (not university credit). Secondary sources say it is \"cost-free for qualified applicants\", needs basic linear algebra, probability and statistics and programming, and at least 5-6 hours a week. Applications reported open 15 October to 15 November 2026; cohort reported to start 17 January 2027; enrolment by invitation. The official CMU-Africa page could not be read on 2 November 2026.",
+      "category": [
+        "Training"
+      ],
+      "audience": [
+        "university-student",
+        "recent-graduate",
+        "graduate",
+        "young-professional"
+      ],
+      "country": "Online",
+      "city": "",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "Reported by secondary sources: next cohort starts 17 January 2027",
+      "duration": "Reported by secondary sources: six courses of about 45 hours each, at least 5-6 hours a week",
+      "application_deadline": "2026-11-15",
+      "deadline_utc": "",
+      "deadline_text": "Reported by secondary sources: \"Application Deadline: November 15, 2026\" and \"October 15-November 15, 2026: applications and recommendations open\", new cohort starts January 17, 2027 (Opportunities for Africans, re-read 9 November 2026). The official CMU-Africa pages could not be opened on 2 or 9 November 2026.",
+      "deadline_timezone": "",
+      "opens_on": "2026-10-15",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Reported by secondary sources (Opportunities for Africans, quoting the programme): \"The certificate program is cost-free for qualified applicants.\" Not confirmed on the official page during this cycle."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Not applicable",
+        "accommodation": "Not applicable",
+        "meals": "Not applicable",
+        "visa": "Not applicable",
+        "insurance": "Not applicable",
+        "local_transport": "Not applicable"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "Unknown",
+      "participation_fee": "Unknown",
+      "stipend": "None stated",
+      "age_min": null,
+      "age_max": null,
+      "age_requirement": "Unknown / Not specified",
+      "experience_level": "None required",
+      "experience_requirement": "Reported by secondary sources: aimed at early-career learners and undergraduate students as well as working professionals; no work experience stated as required",
+      "education_requirement": "Reported by secondary sources: introductory linear algebra, probability and statistics, and computer programming experience",
+      "nationality_requirements": [],
+      "drc_eligible": "Unclear",
+      "language_requirement": "Unknown / Not specified (English-language programme by CMU-Africa; not confirmed)",
+      "eligibility": [
+        "Reported by secondary sources: introductory linear algebra and probability and statistics",
+        "Reported by secondary sources: computer programming experience",
+        "Reported by secondary sources: laptop or desktop computer and reliable internet",
+        "Reported by secondary sources: at least five hours a week available",
+        "Nationality or residence rule not found"
+      ],
+      "other_requirements": [
+        "Reported by secondary sources: enrolment by invitation, based on the application and available space"
+      ],
+      "documents_required": [
+        "Reported by secondary sources: contact details, academic background, professional experience, CV and a short statement of goals"
+      ],
+      "application_process": [
+        "Reported by secondary sources: apply through the CMU-Africa AI certificate apply page between 15 October and 15 November 2026"
+      ],
+      "official_application_url": "https://www.africa.engineering.cmu.edu/academics/ai-certificate/apply.html",
+      "official_information_url": "https://www.africa.engineering.cmu.edu/academics/ai-certificate/index.html",
+      "source_url": "https://www.opportunitiesforafricans.com/carnegie-mellon-university-artificial-intelligence-certificate-for-africa/",
+      "source_type": "Aggregator",
+      "source_confidence": "MEDIUM",
+      "verification": "NEEDS VERIFICATION",
+      "sources": [
+        {
+          "label": "Opportunities for Africans: CMU Artificial Intelligence Certificate for Africa (posted 19 October 2026, read 9 November 2026)",
+          "url": "https://www.opportunitiesforafricans.com/carnegie-mellon-university-artificial-intelligence-certificate-for-africa/",
+          "type": "Aggregator"
+        },
+        {
+          "label": "CMU-Africa AI certificate page: could not be read on 2 or 9 November 2026 (certificate error with curl, HTTP 503 with the fetch tool); facts above come from secondary sources",
+          "url": "https://www.africa.engineering.cmu.edu/academics/ai-certificate/index.html",
+          "type": "Official"
+        },
+        {
+          "label": "CMU-Africa AI certificate apply page: could not be read on 2 or 9 November 2026 (certificate error, HTTP 503)",
+          "url": "https://www.africa.engineering.cmu.edu/academics/ai-certificate/apply.html",
+          "type": "Official"
+        }
+      ],
+      "potential_issues": [
+        "Official page could not be read during this cycle; deadline, cost and eligibility are from secondary sources",
+        "\"Cost-free\" applies to \"qualified applicants\"; not confirmed on the official page",
+        "Nationality or residence rules not found",
+        "Needs maths and programming background"
+      ],
+      "benefits": [
+        "Reported by secondary sources: digital badge per course and a verifiable certificate on completion"
+      ],
+      "action": "Open the CMU-Africa AI certificate page in a browser to confirm the deadline (reported as 15 November 2026), cost and eligibility before applying.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-11-02",
+      "notes": "Official CMU-Africa site returned a certificate error to curl and HTTP 503 to the fetch tool on 2 and 9 November 2026; the certificate warning was not bypassed.",
+      "archive_id": "cmu-africa-ai-certificate-2027@2026-11-15",
+      "archived_on": "2026-11-30"
+    },
+    {
+      "id": "d-prize-challenge-2026-2027",
+      "title": "D-Prize Challenge 2026/2027",
+      "organization": "D-Prize",
+      "overview": "Grants of up to USD 20,000 for new social entrepreneurs to run a three-month pilot of a proven poverty intervention in a developing country, applied for with a two-page concept note.",
+      "category": [
+        "Entrepreneurship",
+        "Competition or Award"
+      ],
+      "audience": [
+        "university-student",
+        "recent-graduate",
+        "entrepreneur",
+        "young-professional"
+      ],
+      "country": "Any developing country",
+      "city": "Unknown / Not specified",
+      "location_type": "Multiple locations",
+      "delivery_mode": "Online",
+      "program_dates": "Three-month pilot after selection",
+      "duration": "3-month pilot",
+      "application_deadline": "2026-11-15",
+      "deadline_utc": "",
+      "deadline_text": "Midnight PT (Pacific Time) per the D-Prize site (read 9 November 2026): early submission 25 October 2026 (passed), regular submission 15 November 2026, extension 6 December 2026. The D-Prize extension page (read 9 November 2026): \"The regular D-Prize competition deadline is 15 November, 2026. However, we are offering an extension until 6 December 2026 for entrepreneurs who need extra time.\" The FAQ says applicants for the Extended deadline \"must register in advance\".",
+      "deadline_timezone": "America/Los_Angeles",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": false,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "D-Prize: \"up to $20,000 USD to support a three-month pilot\" for selected winners."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "Unknown / Not specified",
+      "stipend": "Unknown / Not specified",
+      "age_min": 18,
+      "age_max": null,
+      "age_requirement": "18 or older",
+      "experience_level": "None required",
+      "experience_requirement": "Open to students, recent graduates, entrepreneurs and professionals; new organisations only",
+      "education_requirement": "Unknown / Not specified",
+      "nationality_requirements": [
+        "Winners can be from anywhere and operate in any developing country with extreme poverty"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "English",
+      "eligibility": [
+        "18 or older",
+        "New organisations only (usually under 18 months of operation and under USD 30,000 raised)",
+        "A clear plan to live and work in the country of the pilot",
+        "Must address one of D-Prize's published challenges"
+      ],
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Choose one of the published challenges and submit a two-page concept note and résumé(s)"
+      ],
+      "official_application_url": "",
+      "official_information_url": "https://www.d-prize.org/",
+      "source_url": "https://www.d-prize.org/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "D-Prize (read 9 November 2026)",
+          "url": "https://www.d-prize.org/",
+          "type": "Official"
+        },
+        {
+          "label": "D-Prize FAQs (read 2 November 2026)",
+          "url": "https://www.d-prize.org/faqs",
+          "type": "Official"
+        },
+        {
+          "label": "D-Prize Round 1 extension form (read 9 November 2026)",
+          "url": "https://www.d-prize.org/extension",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunities for Africans",
+          "url": "https://www.opportunitiesforafricans.com/d-prize-challenge-2026-2027-for-social-entrepreneurs-to-fight-poverty/",
+          "type": "Aggregator"
+        }
+      ],
+      "potential_issues": [
+        "A competitive grant, not a job",
+        "You must plan to live and work where the pilot runs",
+        "The early deadline (25 October 2026) has passed; the 6 December extension requires registering in advance on the D-Prize extension page"
+      ],
+      "benefits": [],
+      "action": "Read the D-Prize challenges and submit a concept note by 15 November 2026 (regular deadline), or register in advance for the 6 December 2026 extension.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-10-05",
+      "notes": "",
+      "archive_id": "d-prize-challenge-2026-2027@2026-11-15",
+      "archived_on": "2026-11-30"
+    },
+    {
+      "id": "itu-gender-champions-programme-2027",
+      "title": "ITU Gender Champions Programme 2027",
+      "organization": "International Telecommunication Union (ITU)",
+      "overview": "Programme for young women leading digital transformation and digital inclusion.",
+      "category": [
+        "Youth Programme",
+        "Leadership"
+      ],
+      "audience": [
+        "young-professional",
+        "university-student"
+      ],
+      "country": "International",
+      "city": "Not stated",
+      "location_type": "Multiple locations",
+      "delivery_mode": "Hybrid",
+      "program_dates": "AI for Good Summit, Geneva, 21 to 25 June 2027",
+      "duration": "Unknown / Not specified",
+      "application_deadline": "2026-11-15",
+      "deadline_utc": "",
+      "deadline_text": "\"Applications close | 15 November 2026\" (ITU page, read 9 November 2026; no time or time zone stated, no extension mentioned); review and selection 16 November 2026 to 7 March 2027; champions announced 8 March 2027.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "2026-09-21",
+      "open_now": false,
+      "rolling": false,
+      "recurring": false,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Travel Funded",
+      "funding_details": [
+        "ITU terms of reference: ITU provides a round-trip economy flight, accommodation and a per diem subsistence allowance; champions pay all other costs, including visas and insurance.",
+        "Project support is subject to the availability of funds."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Covered",
+        "accommodation": "Covered",
+        "meals": "Partially covered",
+        "visa": "Not covered",
+        "insurance": "Not covered",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": true,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "Unknown / Not specified",
+      "stipend": "Unknown / Not specified",
+      "age_min": 18,
+      "age_max": 25,
+      "age_requirement": "At least 18 and at most 25 when applying",
+      "experience_level": "Not stated",
+      "experience_requirement": "Unknown / Not specified",
+      "education_requirement": "Unknown / Not specified",
+      "nationality_requirements": [
+        "No nationality condition stated on the ITU page or terms"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "English",
+      "eligibility": [
+        "Young women aged 18 to 25",
+        "Up to four champions are selected",
+        "Applications in English"
+      ],
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [],
+      "official_application_url": "https://forms.cloud.microsoft/e/N6J1QihUx6?origin=lprLink",
+      "official_information_url": "https://www.itu.int/initiatives/gender-equality/gender-champions/",
+      "source_url": "https://www.itu.int/initiatives/gender-equality/gender-champions/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "ITU Gender Champions (read 9 November 2026)",
+          "url": "https://www.itu.int/initiatives/gender-equality/gender-champions/",
+          "type": "Official"
+        },
+        {
+          "label": "ITU terms of reference (PDF) (read 2 November 2026)",
+          "url": "https://www.itu.int/initiatives/gender-equality/wp-content/uploads/sites/9/2026/09/ITU-Gender-Champion-Programme-ToRs.pdf",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunities for Africans",
+          "url": "https://www.opportunitiesforafricans.com/the-itu-gender-champions-programme-2027-for-young-women-leading-digital-transformation-and-digital-inclusion/",
+          "type": "Aggregator"
+        }
+      ],
+      "potential_issues": [
+        "For young women only",
+        "Only up to four places",
+        "Visa and insurance costs are not covered"
+      ],
+      "benefits": [],
+      "action": "Read the ITU terms of reference and apply through the form linked on the ITU page before 15 November 2026.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-10-05",
+      "notes": "",
+      "archive_id": "itu-gender-champions-programme-2027@2026-11-15",
+      "archived_on": "2026-11-30"
+    },
+    {
+      "id": "novartis-next-generation-scientist-2027",
+      "title": "Next Generation Scientist Program 2027 (Novartis and University of Basel)",
+      "organization": "Novartis, with the University of Basel",
+      "overview": "A 3-month research internship and leadership programme at the Novartis research site in Basel, Switzerland, from 1 June to 31 August 2027, for MSc, PhD and MD students enrolled at universities in low- and middle-income countries. Interns work on a scientific, clinical research or global health project with a Novartis mentor. Novartis pays a monthly stipend for incidentals and basic living expenses.",
+      "category": [
+        "Internship",
+        "Fellowship"
+      ],
+      "audience": [
+        "postgraduate-student",
+        "university-student"
+      ],
+      "country": "Switzerland",
+      "city": "Basel",
+      "location_type": "Abroad outside Africa",
+      "delivery_mode": "In-person",
+      "program_dates": "1 June to 31 August 2027",
+      "duration": "3 months",
+      "application_deadline": "2026-11-15",
+      "deadline_utc": "",
+      "deadline_text": "Posted 15 October 2026; the Novartis Workday posting REQ-10089124 carries the structured data \"datePosted\": \"2026-10-15\" and \"validThrough\": \"2026-11-15\" (re-read 9 November 2026). No closing time is stated. Opportunity Desk also reports a 15 November 2026 deadline.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "2026-10-15",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Partially Funded",
+      "funding_details": [
+        "Novartis: \"Novartis will provide a monthly stipend to cover incidentals and basic living expenses.\" No amount is stated (the posting's salary field shows CHF 0.00 - CHF 0.00).",
+        "Flights, visa, accommodation and insurance are not mentioned on the posting."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Covered",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "No fee stated",
+      "stipend": "Monthly stipend for incidentals and basic living expenses (amount not stated)",
+      "age_min": null,
+      "age_max": null,
+      "age_requirement": "Unknown / Not specified",
+      "experience_level": "None required",
+      "experience_requirement": "No work experience is listed; applicants must be enrolled as MSc, PhD or MD students",
+      "education_requirement": "\"Enrolled at university as MSc, PhD or MD student in a geography of scope (low- and middle-income country)\"",
+      "nationality_requirements": [
+        "Enrolled at a university in a low- or middle-income country (\"geography of scope\"); the list of countries in scope is not given on the posting"
+      ],
+      "drc_eligible": "Unclear",
+      "language_requirement": "\"Advanced verbal and written English communication skills\"",
+      "eligibility": [
+        "Enrolled as an MSc, PhD or MD student at a university in a low- or middle-income country",
+        "Advanced spoken and written English",
+        "Active participation in all programme and training activities",
+        "Preferred fields: translational science, clinical development and global health (therapeutic areas include cardiovascular disease, oncology, infectious diseases such as malaria and leishmaniasis, and sickle cell disease)"
+      ],
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Apply through the Novartis careers site (Workday) for REQ-10089124 before 15 November 2026"
+      ],
+      "official_application_url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Basel-City/Next-Generation-Scientist-2027_REQ-10089124-1",
+      "official_information_url": "https://www.novartis.com/careers/career-search/job/details/req-10089124-next-generation-scientist-2027",
+      "source_url": "https://www.novartis.com/careers/career-search/job/details/req-10089124-next-generation-scientist-2027",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "Novartis careers: Next Generation Scientist 2027, REQ-10089124 (read 9 November 2026)",
+          "url": "https://www.novartis.com/careers/career-search/job/details/req-10089124-next-generation-scientist-2027",
+          "type": "Official"
+        },
+        {
+          "label": "Novartis Workday posting REQ-10089124 (posting dates 15 October to 15 November 2026) (read 9 November 2026)",
+          "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Basel-City/Next-Generation-Scientist-2027_REQ-10089124-1",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunity Desk: Next Generation Scientist Program 2027 (read 26 October 2026)",
+          "url": "https://opportunitydesk.org/2026/10/21/next-generation-scientist-program-2027/",
+          "type": "Aggregator"
+        }
+      ],
+      "potential_issues": [
+        "The countries in scope are not listed on the posting; the DRC is a low-income country but is not named",
+        "Stipend amount not stated; flights, visa, accommodation and insurance not mentioned",
+        "The deadline comes from the Workday posting end date; no closing time is given",
+        "Requires a Swiss visa for DRC nationals"
+      ],
+      "benefits": [],
+      "action": "Read Novartis posting REQ-10089124 and apply on the Novartis careers site before 15 November 2026 if you are an MSc, PhD or MD student at a university in a low- or middle-income country.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-10-26",
+      "notes": "VERIFIED on Novartis's own pages (posting end date, eligibility and the stipend wording). The posting does not list the eligible countries or state the stipend amount.",
+      "archive_id": "novartis-next-generation-scientist-2027@2026-11-15",
+      "archived_on": "2026-11-30"
+    },
+    {
+      "id": "undp-internship-development-as-defense-home-based-2026",
+      "title": "UNDP home-based internship: Development as Defense (stakeholder mapping, partnerships and financing)",
+      "organization": "United Nations Development Programme (UNDP)",
+      "overview": "A six-month, home-based internship with UNDP's Bureau for Policy and Programme Support: research mapping how defence and security actors see development, and possible partners and funding for UNDP. Open to students and recent graduates; USD 500 a month stipend.",
+      "category": [
+        "Internship"
+      ],
+      "audience": [
+        "university-student",
+        "postgraduate-student",
+        "recent-graduate"
+      ],
+      "country": "Online (home-based)",
+      "city": "",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "Unknown / Not specified",
+      "duration": "Six months, full time",
+      "application_deadline": "2026-11-15",
+      "deadline_utc": "2026-11-16T04:59:00Z",
+      "deadline_text": "Posted 9 November 2026; the posting's end date in UNDP's careers data is 2026-11-16T04:59:00+00:00, that is 15 November 2026 at 23:59 New York time (read 9 November 2026). 'Vacancy Timeline: 1 Week'.",
+      "deadline_timezone": "America/New_York",
+      "opens_on": "2026-11-09",
+      "open_now": true,
+      "rolling": false,
+      "recurring": false,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Partially Funded",
+      "funding_details": [
+        "\"UNDP will not pay interns for internship but will provide a stipend in the amount of USD $500 monthly in accordance with the provisions of the UNDP internship policy.\"",
+        "Medical insurance and home equipment are the intern's responsibility."
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Covered",
+        "flight": "Not applicable",
+        "accommodation": "Not applicable",
+        "meals": "Not applicable",
+        "visa": "Not applicable",
+        "insurance": "Not covered",
+        "local_transport": "Not applicable"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "None; the posting says no fee is charged at any stage of recruitment",
+      "stipend": "USD 500 a month",
+      "age_min": null,
+      "age_max": null,
+      "age_requirement": "Unknown / Not specified",
+      "experience_level": "None required",
+      "experience_requirement": "No work experience required (internship for students and recent graduates)",
+      "education_requirement": "One of: enrolled in a graduate programme (second university degree or higher); in the final year of a bachelor's programme; graduated within the past year (the internship must start within one year of graduation); or enrolled in a postgraduate professional traineeship; preferred fields: development studies, economics, governance, health or related fields",
+      "nationality_requirements": [
+        "No nationality condition stated on the posting"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "Fluent English, written and spoken; another UN language is an advantage",
+      "eligibility": [
+        "Student or recent graduate as defined in the education requirement",
+        "Preferred fields: development studies, economics, governance, health or development",
+        "Fluent written and spoken English; proficient with Microsoft Office including advanced Excel",
+        "Full time (flexibility allowed for study programmes)"
+      ],
+      "other_requirements": [
+        "Arrange your own medical insurance (not reimbursed by UNDP)",
+        "Remote interns provide their own equipment (e.g. a laptop), Internet and communication access and workspace"
+      ],
+      "documents_required": [
+        "Self-certification of good health before starting"
+      ],
+      "application_process": [
+        "Apply on UNDP's careers site (job 37982) before the closing time"
+      ],
+      "official_application_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37982",
+      "official_information_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37982",
+      "source_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37982",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "UNDP careers site (Oracle), job 37982: full posting read in the site's own job data (read 9 November 2026)",
+          "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37982",
+          "type": "Official"
+        }
+      ],
+      "potential_issues": [
+        "Medical insurance is the intern's responsibility and is not reimbursed",
+        "\"Visas will be not provided for remote internships\"",
+        "Short window: posted on 9 November 2026 and closes on 15 November 2026 (New York time)"
+      ],
+      "benefits": [
+        "Six months of work experience with UNDP"
+      ],
+      "action": "Read UNDP job 37982 and apply on UNDP's careers site before 23:59 New York time on 15 November 2026.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-11-09",
+      "notes": "",
+      "archive_id": "undp-internship-development-as-defense-home-based-2026@2026-11-15",
+      "archived_on": "2026-11-30"
     }
   ]
 }
