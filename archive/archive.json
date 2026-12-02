@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "programs": [
     {
       "id": "koica-youth-leaders-programme-2026-2027",
@@ -3754,6 +3754,110 @@
       "notes": "",
       "archive_id": "undp-internship-development-as-defense-home-based-2026@2026-11-15",
       "archived_on": "2026-11-30"
+    },
+    {
+      "id": "unearthodox-exploration-co-lab-2027",
+      "title": "Unearthodox Exploration Co-Lab 2027: Edges of Possibility",
+      "organization": "Unearthodox",
+      "overview": "A ten-month online incubation for early-stage initiatives working on environmental and societal change, with CHF 10,000 of funding and tailored non-financial support.",
+      "category": [
+        "Entrepreneurship",
+        "Training"
+      ],
+      "audience": [
+        "entrepreneur",
+        "young-professional",
+        "any-adult"
+      ],
+      "country": "Online",
+      "city": "Online",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "1 March to 31 December 2027",
+      "duration": "10 months",
+      "application_deadline": "2026-11-16",
+      "deadline_utc": "2026-11-16T22:59:59Z",
+      "deadline_text": "\"Nov 16, 2026, 11:59 PM GMT+1\" (official application portal, read 9 November 2026); the Unearthodox open call says applications are open from 15 September to 16 November 2026. No extension mentioned.",
+      "deadline_timezone": "UTC+1",
+      "opens_on": "2026-09-15",
+      "open_now": false,
+      "rolling": false,
+      "recurring": false,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Unearthodox: \"CHF 10,000 to help move your initiative forward\" plus about \"CHF 60,000 in value of non-financial, tailored support\" for selected initiatives."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "Unknown / Not specified",
+      "stipend": "Unknown / Not specified",
+      "age_min": null,
+      "age_max": null,
+      "age_requirement": "Unknown / Not specified",
+      "experience_level": "Some experience needed",
+      "experience_requirement": "An early-stage initiative already beyond the idea stage",
+      "education_requirement": "Unknown / Not specified",
+      "nationality_requirements": [
+        "No nationality condition stated"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "English",
+      "eligibility": [
+        "Early-stage initiative at the intersection of environmental and societal change, beyond the idea stage",
+        "All activities in English",
+        "Group calls scheduled within UTC-6 to UTC+6"
+      ],
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [],
+      "official_application_url": "https://apply.younoodle.com/showcase/competition/edges_of_possibility_2027",
+      "official_information_url": "https://unearthodox.org/2026/09/open-call-edges-of-possibility-exploration-co-lab-2027/",
+      "source_url": "https://unearthodox.org/2026/09/open-call-edges-of-possibility-exploration-co-lab-2027/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "Unearthodox: open call (read 9 November 2026)",
+          "url": "https://unearthodox.org/2026/09/open-call-edges-of-possibility-exploration-co-lab-2027/",
+          "type": "Official"
+        },
+        {
+          "label": "Application portal linked by Unearthodox (read 9 November 2026)",
+          "url": "https://apply.younoodle.com/showcase/competition/edges_of_possibility_2027",
+          "type": "Official"
+        }
+      ],
+      "potential_issues": [
+        "Requires an existing initiative",
+        "Selective"
+      ],
+      "benefits": [],
+      "action": "Read the open call and apply on the linked portal before 16 November 2026.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-10-05",
+      "notes": "",
+      "archive_id": "unearthodox-exploration-co-lab-2027@2026-11-16",
+      "archived_on": "2026-12-02"
     }
   ]
 }

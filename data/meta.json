@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-11-30T17:23:43Z",
+  "last_refresh": "2026-12-02T00:17:57Z",
   "counts": {
-    "total": 76,
-    "archived": 33,
+    "total": 75,
+    "archived": 34,
     "by_status": {
       "OPEN": 19,
-      "CLOSING SOON": 5,
+      "CLOSING SOON": 1,
       "UPCOMING": 32,
-      "DEADLINE PASSED": 7,
+      "DEADLINE PASSED": 10,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -22,37 +22,38 @@
       "Free": 8,
       "Unpaid": 3,
       "Self Funded": 0,
-      "Funding Unclear": 41
+      "Funding Unclear": 40
     },
     "by_verification": {
-      "VERIFIED": 28,
+      "VERIFIED": 27,
       "PARTIALLY VERIFIED": 39,
       "NEEDS VERIFICATION": 9
     },
     "in_kinshasa": 17,
-    "remote": 20,
+    "remote": 19,
     "fee_required": 5
   },
   "deadline_buckets": {
     "30": [
+      "african-union-commission-internship-programme-2026",
       "allianz-social-shifters-movenow-challenge-2026",
-      "internet-society-fellowship-2027"
+      "fao-regional-office-africa-internship-2027",
+      "fao-regional-volunteer-programme-2027",
+      "internet-society-fellowship-2027",
+      "unesco-internship-programme",
+      "unfpa-global-internship-roster-2026",
+      "unfpa-supply-chain-internship-roster-2026-copenhagen"
     ],
     "14": [],
     "7": [],
-    "3": [
-      "mcw-global-young-leaders-fellowship-2027"
-    ],
+    "3": [],
     "1": [
-      "alu-mastercard-foundation-scholars-january-2027",
-      "jim-leech-mastercard-foundation-fellowship-2027",
-      "ned-hurford-youth-fellows-2027",
-      "wff-youth-policy-board-2027-2028"
+      "mcw-global-young-leaders-fellowship-2027"
     ]
   },
   "watch": {
-    "checked": 64,
-    "ok": 60,
+    "checked": 63,
+    "ok": 59,
     "blocked_or_unreachable": 4,
     "dead": 0
   },
@@ -60,7 +61,7 @@
     {
       "id": "african-union-youth-volunteer-corps",
       "type": "source_changed",
-      "since": "2026-11-25",
+      "since": "2026-12-02",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -78,7 +79,7 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-11-30",
+      "since": "2026-12-02",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -96,25 +97,19 @@
     {
       "id": "obama-foundation-leaders",
       "type": "source_changed",
-      "since": "2026-11-10",
+      "since": "2026-12-02",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
       "id": "african-union-commission-internship-programme-2026",
       "type": "source_changed",
-      "since": "2026-11-25",
-      "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
-    },
-    {
-      "id": "unearthodox-exploration-co-lab-2027",
-      "type": "source_changed",
-      "since": "2026-11-24",
+      "since": "2026-12-02",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
       "id": "youth-global-forum-2027-paris",
       "type": "source_changed",
-      "since": "2026-11-21",
+      "since": "2026-12-02",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {

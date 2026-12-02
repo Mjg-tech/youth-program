@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-02",
+      "id": "unearthodox-exploration-co-lab-2027",
+      "title": "Unearthodox Exploration Co-Lab 2027: Edges of Possibility",
+      "field": "(archived)",
+      "old": "2026-11-16",
+      "new": "archive"
+    },
+    {
       "date": "2026-11-30",
       "id": "cmu-africa-ai-certificate-2027",
       "title": "CMU-Africa Certificate in Artificial Intelligence for Africa (cohort starting January 2027)",
@@ -4571,14 +4579,6 @@
       "field": "(new record)",
       "old": null,
       "new": "added"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "koica-youth-leaders-programme-2026-2027",
-      "title": "KOICA Youth Leaders Program 2026 to 2027",
-      "field": "(archived)",
-      "old": "2026-06-26",
-      "new": "archive"
     }
   ]
 }
