@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-02T00:17:57Z",
+  "last_refresh": "2026-12-03T05:32:59Z",
   "counts": {
     "total": 75,
     "archived": 34,
@@ -79,7 +79,7 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-12-02",
+      "since": "2026-12-03",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
