@@ -2,6 +2,22 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-04",
+      "id": "sir-cyril-taylor-young-african-leaders-2027",
+      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly)",
+      "field": "(cycle closed)",
+      "old": "2026-11-19",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "undp-rome-centre-climate-energy-intern-2026",
+      "title": "UNDP Rome Centre: Intern, Climate and Energy Project Support (Rome or home-based)",
+      "field": "(archived)",
+      "old": "2026-11-19",
+      "new": "archive"
+    },
+    {
       "date": "2026-12-02",
       "id": "unearthodox-exploration-co-lab-2027",
       "title": "Unearthodox Exploration Co-Lab 2027: Edges of Possibility",
@@ -4563,22 +4579,6 @@
       "field": "(archived)",
       "old": "2026-06-26",
       "new": "archive"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "youth-global-forum-2027-paris",
-      "title": "Youth Global Forum 2027 (Paris)",
-      "field": "official_application_url",
-      "old": "https://thecgdl.org/youth-global-forum-2027-funded-category-form/",
-      "new": ""
-    },
-    {
-      "date": "2026-10-05",
-      "id": "koica-youth-leaders-programme-2026-2027",
-      "title": "KOICA Youth Leaders Program 2026 to 2027",
-      "field": "(new record)",
-      "old": null,
-      "new": "added"
     }
   ]
 }

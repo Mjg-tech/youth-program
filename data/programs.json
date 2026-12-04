@@ -736,7 +736,7 @@
       "recurring": false,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "Social Shifters: \"Multiple awards of $5,000 and $10,000 USD will be allocated, totalling $30,000 in each of our three main award categories\".",
@@ -3489,7 +3489,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Partially Funded",
       "funding_details": [
         "A project stipend of up to USD 5,000, upon approval of the project budget",
@@ -4087,7 +4087,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "\"Costs Covered by MCW\": international economy flights, housing from the evening of 19 July to 29 July 2027, three meals a day from 20 to 29 July, round-trip travel New York-Burlington, public transport to and from the New York airports.",
@@ -5535,17 +5535,17 @@
       "delivery_mode": "Hybrid",
       "program_dates": "12 months; AFS Youth Assembly and \"Effect+ in the Community\" workshop in Switzerland in August 2027 (exact days not stated); online certificate and workshops before; 6-month impact project after",
       "duration": "12 months",
-      "application_deadline": "2026-11-19",
-      "deadline_utc": "2026-11-19T23:59:00Z",
-      "deadline_text": "\"Application Deadline: November 19, 2026 23:59 UTC\" (AFS Youth Assembly announcement posted 16 October 2026, read 9 November 2026). The organiser adds: \"Applications will be reviewed on a first come first served basis.\"",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "Last cycle closed on 2026-11-19. Next cycle not announced yet.",
       "deadline_timezone": "UTC",
-      "opens_on": "2026-10-16",
+      "opens_on": "",
       "open_now": true,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-19.",
+      "last_cycle_deadline": "2026-11-19",
+      "status": "OPEN",
       "funding_type": "Fully Funded",
       "funding_details": [
         "AFS Youth Assembly: \"This is a 12-month fully funded scholarship that covers the costs of participating in all program elements listed below.\"",
@@ -5609,7 +5609,7 @@
       "source_url": "https://www.youthassembly.org/2026/10/16/young-african-leaders-scholarships/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "AFS Youth Assembly: Apply Now for the 2027 Sir Cyril Taylor Young African Leaders Program (posted 16 October 2026, read 9 November 2026)",
@@ -5638,7 +5638,7 @@
       "action": "Read the AFS Youth Assembly announcement and apply through its form before 19 November 2026, 23:59 UTC, if you are 18-35, from Sub-Saharan Africa, hold a valid passport and can travel to Geneva in August 2027.",
       "last_verified": "2026-11-09",
       "date_discovered": "2026-11-02",
-      "notes": "Third edition; the first two editions selected leaders from Uganda, Kenya, Nigeria, Mali, South Africa, Ghana, Malawi and Namibia."
+      "notes": "Third edition; the first two editions selected leaders from Uganda, Kenya, Nigeria, Mali, South Africa, Ghana, Malawi and Namibia. [auto 2026-12-04] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens."
     },
     {
       "id": "st-gallen-global-ideas-competition-2027",
@@ -6212,115 +6212,6 @@
       "last_verified": "2026-10-05",
       "date_discovered": "2026-10-05",
       "notes": ""
-    },
-    {
-      "id": "undp-rome-centre-climate-energy-intern-2026",
-      "title": "UNDP Rome Centre: Intern, Climate and Energy Project Support (Rome or home-based)",
-      "organization": "United Nations Development Programme (UNDP)",
-      "overview": "A six-month internship supporting the climate and energy portfolio of UNDP's Rome Centre (which runs Youth4Climate), done in the Rome office or from home. Open to students and recent graduates; a monthly stipend is paid.",
-      "category": [
-        "Internship"
-      ],
-      "audience": [
-        "university-student",
-        "postgraduate-student",
-        "recent-graduate"
-      ],
-      "country": "Italy (Rome) or home-based",
-      "city": "Rome or home-based",
-      "location_type": "Remote",
-      "delivery_mode": "Online",
-      "program_dates": "Unknown / Not specified",
-      "duration": "Six months, full time",
-      "application_deadline": "2026-11-19",
-      "deadline_utc": "2026-11-20T04:59:00Z",
-      "deadline_text": "Posted 5 November 2026; the posting's end date in UNDP's careers data is 2026-11-20T04:59:00+00:00, that is 19 November 2026 at 23:59 New York time (read 9 November 2026). 'Vacancy Timeline: 2 Weeks'.",
-      "deadline_timezone": "America/New_York",
-      "opens_on": "2026-11-05",
-      "open_now": true,
-      "rolling": false,
-      "recurring": false,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
-      "funding_type": "Partially Funded",
-      "funding_details": [
-        "Interns not funded by a university, government, foundation or scholarship receive a monthly stipend \"intended to help cover basic daily expenses\"; interns with outside support receive the difference, if any; amount not stated.",
-        "Travel, visas, accommodation and living costs are the intern's responsibility; insurance is not reimbursed."
-      ],
-      "coverage": {
-        "tuition": "Not applicable",
-        "stipend": "Covered",
-        "flight": "Not covered",
-        "accommodation": "Not covered",
-        "meals": "Not specified",
-        "visa": "Not covered",
-        "insurance": "Not covered",
-        "local_transport": "Not specified"
-      },
-      "travel_funded": false,
-      "flight_funded": false,
-      "accommodation_funded": false,
-      "meals_funded": false,
-      "visa_funded": false,
-      "insurance_funded": false,
-      "local_transport_funded": false,
-      "application_fee": "No fee stated",
-      "participation_fee": "None; the posting says no fee is charged at any stage of recruitment",
-      "stipend": "Monthly stipend (amount not stated); interns with outside funding receive the difference, if any",
-      "age_min": null,
-      "age_max": null,
-      "age_requirement": "Unknown / Not specified",
-      "experience_level": "None required",
-      "experience_requirement": "No work experience required (internship for students and recent graduates)",
-      "education_requirement": "Enrolled in a graduate programme (master's level preferred), in the final year of a bachelor's programme, or graduated within the past year; fields such as public policy, political science, environmental science, energy, climate policy, international relations, economics, engineering, marketing or related",
-      "nationality_requirements": [
-        "No nationality condition stated on the posting"
-      ],
-      "drc_eligible": "Yes",
-      "language_requirement": "Excellent English; another UN language or Italian is an asset",
-      "eligibility": [
-        "Student or recent graduate as defined in the education requirement",
-        "Excellent oral and written English; another UN language or Italian is an asset",
-        "State in the application whether you apply for home-based or office-based work, your availability and your city and country of residence during the internship"
-      ],
-      "other_requirements": [
-        "Arrange your own medical insurance (not reimbursed by UNDP)",
-        "Travel, visas, passports, accommodation and living costs are the intern's responsibility"
-      ],
-      "documents_required": [
-        "Letter from your university confirming current enrolment and graduation date",
-        "If sponsored, a letter from your university confirming the sponsorship",
-        "Letter of recommendation from a professor",
-        "Proof of medical insurance"
-      ],
-      "application_process": [
-        "Apply on UNDP's careers site (job 37931) before the closing time"
-      ],
-      "official_application_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37931",
-      "official_information_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37931",
-      "source_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37931",
-      "source_type": "Official",
-      "source_confidence": "HIGH",
-      "verification": "VERIFIED",
-      "sources": [
-        {
-          "label": "UNDP careers site (Oracle), job 37931: full posting read in the site's own job data (read 9 November 2026)",
-          "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37931",
-          "type": "Official"
-        }
-      ],
-      "potential_issues": [
-        "Medical insurance is the intern's responsibility and is not reimbursed",
-        "The stipend amount is not stated"
-      ],
-      "benefits": [
-        "Six months of work experience with UNDP"
-      ],
-      "action": "Read UNDP job 37931, say that you apply for home-based work if you will stay in the DRC, and apply before 23:59 New York time on 19 November 2026.",
-      "last_verified": "2026-11-09",
-      "date_discovered": "2026-11-09",
-      "notes": "The intern chooses office-based work in Rome or home-based work."
     },
     {
       "id": "unesco-internship-programme",
@@ -8461,5 +8352,5 @@
       "notes": ""
     }
   ],
-  "status_computed_on": "2026-12-03"
+  "status_computed_on": "2026-12-04"
 }

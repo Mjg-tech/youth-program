@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-03T05:32:59Z",
+  "last_refresh": "2026-12-04T06:19:28Z",
   "counts": {
-    "total": 75,
-    "archived": 34,
+    "total": 74,
+    "archived": 36,
     "by_status": {
-      "OPEN": 19,
-      "CLOSING SOON": 1,
+      "OPEN": 18,
+      "CLOSING SOON": 2,
       "UPCOMING": 32,
-      "DEADLINE PASSED": 10,
+      "DEADLINE PASSED": 9,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -16,7 +16,7 @@
       "Paid": 3,
       "Fully Funded": 6,
       "Substantially Funded": 2,
-      "Partially Funded": 6,
+      "Partially Funded": 5,
       "Travel Funded": 3,
       "Participation Funded": 4,
       "Free": 8,
@@ -25,35 +25,34 @@
       "Funding Unclear": 40
     },
     "by_verification": {
-      "VERIFIED": 27,
-      "PARTIALLY VERIFIED": 39,
+      "VERIFIED": 25,
+      "PARTIALLY VERIFIED": 40,
       "NEEDS VERIFICATION": 9
     },
     "in_kinshasa": 17,
-    "remote": 19,
+    "remote": 18,
     "fee_required": 5
   },
   "deadline_buckets": {
     "30": [
       "african-union-commission-internship-programme-2026",
-      "allianz-social-shifters-movenow-challenge-2026",
       "fao-regional-office-africa-internship-2027",
       "fao-regional-volunteer-programme-2027",
-      "internet-society-fellowship-2027",
       "unesco-internship-programme",
       "unfpa-global-internship-roster-2026",
       "unfpa-supply-chain-internship-roster-2026-copenhagen"
     ],
-    "14": [],
+    "14": [
+      "allianz-social-shifters-movenow-challenge-2026",
+      "internet-society-fellowship-2027"
+    ],
     "7": [],
     "3": [],
-    "1": [
-      "mcw-global-young-leaders-fellowship-2027"
-    ]
+    "1": []
   },
   "watch": {
-    "checked": 63,
-    "ok": 59,
+    "checked": 62,
+    "ok": 58,
     "blocked_or_unreachable": 4,
     "dead": 0
   },
@@ -79,13 +78,19 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-12-03",
+      "since": "2026-12-04",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
       "id": "icann-fellowship",
       "type": "source_changed",
       "since": "2026-11-11",
+      "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
+    },
+    {
+      "id": "jim-leech-mastercard-foundation-fellowship-2027",
+      "type": "source_changed",
+      "since": "2026-12-04",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
