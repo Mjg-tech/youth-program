@@ -2,6 +2,22 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-05",
+      "id": "nrc-logistics-intern-goma-2026",
+      "title": "NRC: Logistics Intern, Goma (DRC), job 22051",
+      "field": "(archived)",
+      "old": "2026-11-20",
+      "new": "archive"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "youth-global-forum-2027-paris",
+      "title": "Youth Global Forum 2027 (Paris)",
+      "field": "(archived)",
+      "old": "2026-11-20",
+      "new": "archive"
+    },
+    {
       "date": "2026-12-04",
       "id": "sir-cyril-taylor-young-african-leaders-2027",
       "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly)",
@@ -4563,22 +4579,6 @@
       "field": "official_information_url",
       "old": "",
       "new": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "world-bank-wbg-pioneers-internships",
-      "title": "World Bank Group Pioneers internship programme",
-      "field": "verification",
-      "old": "NEEDS VERIFICATION",
-      "new": "PARTIALLY VERIFIED"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "koica-youth-leaders-programme-2026-2027",
-      "title": "KOICA Youth Leaders Program 2026 to 2027",
-      "field": "(archived)",
-      "old": "2026-06-26",
-      "new": "archive"
     }
   ]
 }

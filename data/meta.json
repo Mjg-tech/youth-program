@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-04T06:19:28Z",
+  "last_refresh": "2026-12-05T14:41:11Z",
   "counts": {
-    "total": 74,
-    "archived": 36,
+    "total": 72,
+    "archived": 38,
     "by_status": {
       "OPEN": 18,
       "CLOSING SOON": 2,
       "UPCOMING": 32,
-      "DEADLINE PASSED": 9,
+      "DEADLINE PASSED": 7,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -22,16 +22,16 @@
       "Free": 8,
       "Unpaid": 3,
       "Self Funded": 0,
-      "Funding Unclear": 40
+      "Funding Unclear": 38
     },
     "by_verification": {
       "VERIFIED": 25,
-      "PARTIALLY VERIFIED": 40,
+      "PARTIALLY VERIFIED": 38,
       "NEEDS VERIFICATION": 9
     },
     "in_kinshasa": 17,
     "remote": 18,
-    "fee_required": 5
+    "fee_required": 4
   },
   "deadline_buckets": {
     "30": [
@@ -51,8 +51,8 @@
     "1": []
   },
   "watch": {
-    "checked": 62,
-    "ok": 58,
+    "checked": 60,
+    "ok": 56,
     "blocked_or_unreachable": 4,
     "dead": 0
   },
@@ -60,7 +60,7 @@
     {
       "id": "african-union-youth-volunteer-corps",
       "type": "source_changed",
-      "since": "2026-12-02",
+      "since": "2026-12-05",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -78,7 +78,7 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-12-04",
+      "since": "2026-12-05",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -102,25 +102,25 @@
     {
       "id": "obama-foundation-leaders",
       "type": "source_changed",
-      "since": "2026-12-02",
+      "since": "2026-12-05",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
       "id": "african-union-commission-internship-programme-2026",
       "type": "source_changed",
-      "since": "2026-12-02",
-      "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
-    },
-    {
-      "id": "youth-global-forum-2027-paris",
-      "type": "source_changed",
-      "since": "2026-12-02",
+      "since": "2026-12-05",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
       "id": "cmu-africa-ai-certificate-2027",
       "type": "source_changed",
       "since": "2026-11-18",
+      "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
+    },
+    {
+      "id": "mcw-global-young-leaders-fellowship-2027",
+      "type": "source_changed",
+      "since": "2026-12-05",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {

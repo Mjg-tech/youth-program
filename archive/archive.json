@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "programs": [
     {
       "id": "koica-youth-leaders-programme-2026-2027",
@@ -4099,6 +4099,223 @@
       "notes": "The intern chooses office-based work in Rome or home-based work.",
       "archive_id": "undp-rome-centre-climate-energy-intern-2026@2026-11-19",
       "archived_on": "2026-12-04"
+    },
+    {
+      "id": "nrc-logistics-intern-goma-2026",
+      "title": "NRC: Logistics Intern, Goma (DRC), job 22051",
+      "organization": "Norwegian Refugee Council (NRC)",
+      "overview": "A full-time, on-site logistics internship with the Norwegian Refugee Council in Goma, open to holders of a bachelor's degree. NRC's careers data gives the title, place, dates and study level only; duties, pay and duration were not readable.",
+      "category": [
+        "Internship"
+      ],
+      "audience": [
+        "recent-graduate",
+        "graduate"
+      ],
+      "country": "Democratic Republic of the Congo",
+      "city": "Goma",
+      "location_type": "Elsewhere in the DRC",
+      "delivery_mode": "In-person",
+      "program_dates": "Unknown / Not specified",
+      "duration": "Unknown / Not specified",
+      "application_deadline": "2026-11-20",
+      "deadline_utc": "2026-11-20T15:00:00Z",
+      "deadline_text": "Posted on 9 November 2026 (06:09 UTC); the posting's end date in NRC's careers data is 2026-11-20T15:00:00+00:00, that is 20 November 2026 at 15:00 UTC (read 9 November 2026).",
+      "deadline_timezone": "UTC",
+      "opens_on": "2026-11-09",
+      "open_now": true,
+      "rolling": false,
+      "recurring": false,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Pay or allowance not stated in the posting data read."
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Not specified",
+        "flight": "Not applicable",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not applicable",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "Unknown / Not specified",
+      "stipend": "Unknown / Not specified",
+      "age_min": null,
+      "age_max": null,
+      "age_requirement": "Unknown / Not specified",
+      "experience_level": "Not stated",
+      "experience_requirement": "Unknown / Not specified",
+      "education_requirement": "Bachelor's degree (study level in NRC's careers data)",
+      "nationality_requirements": [
+        "Not stated in the posting data read"
+      ],
+      "drc_eligible": "Unclear",
+      "language_requirement": "Unknown / Not specified",
+      "eligibility": [
+        "Study level: bachelor's degree",
+        "Full time, on site in Goma"
+      ],
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Apply on NRC's careers site (job 22051) before 20 November 2026, 15:00 UTC"
+      ],
+      "official_application_url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22051",
+      "official_information_url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22051",
+      "source_url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22051",
+      "source_type": "Official",
+      "source_confidence": "MEDIUM",
+      "verification": "PARTIALLY VERIFIED",
+      "sources": [
+        {
+          "label": "NRC careers site (Oracle), job 22051 'Logistics Intern DR Congo Goma BN': title, location, full time, on-site, bachelor's degree, posted 9 November 2026, end date 20 November 2026 15:00 UTC (read 9 November 2026 in the site's own job data; the page itself loads only with JavaScript)",
+          "url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22051",
+          "type": "Official"
+        }
+      ],
+      "potential_issues": [
+        "Duties, eligibility, pay and duration are not shown in the data read; open the posting in a browser before applying",
+        "Short window: about eleven days",
+        "Based in Goma, on site"
+      ],
+      "benefits": [],
+      "action": "Open NRC job 22051 in a browser to read the duties and conditions, then apply before 20 November 2026, 15:00 UTC.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-11-09",
+      "notes": "Listed on 'NRC NORCAP Careers'. It does not say whether it belongs to NRC's Nashiriki internship programme.",
+      "archive_id": "nrc-logistics-intern-goma-2026@2026-11-20",
+      "archived_on": "2026-12-05"
+    },
+    {
+      "id": "youth-global-forum-2027-paris",
+      "title": "Youth Global Forum 2027 (Paris)",
+      "organization": "CGDL (Canadian Global Dialogue & Leadership Institute)",
+      "overview": "Four-day forum on leadership and public-policy dialogue in Paris, 20 to 23 January 2027, with 30 fully funded and 40 partially funded places. The funded categories charge an application fee.",
+      "category": [
+        "Summit or Event",
+        "Leadership"
+      ],
+      "audience": [
+        "secondary-school",
+        "university-student",
+        "young-professional",
+        "any-adult"
+      ],
+      "country": "France",
+      "city": "Paris",
+      "location_type": "Abroad outside Africa",
+      "delivery_mode": "In-person",
+      "program_dates": "20 to 23 January 2027, Paris",
+      "duration": "4 days",
+      "application_deadline": "2026-11-20",
+      "deadline_utc": "",
+      "deadline_text": "\"Deadline for funded applications | 20 NOVember 2026\" (organiser's page, re-read 9 November 2026 and unchanged since 12 October; the same page showed 18 November 2026 on 5 October 2026). No time or time zone stated.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": false,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Organiser's page: 30 'Fully Funded' and 40 'Partially Funded' seats by competitive selection; 100 'Forum Admission' and 80 'Self Funded' seats by guaranteed selection (re-read 9 November 2026).",
+        "The single application form for the funded categories is priced at USD 16.99 on the organiser's page; on 9 November 2026 the form's billing box showed \"Application Fee for Fully/Partially Funded Category\" USD 16.99 plus \"Service Charges, VAT & Processing Fee\" USD 3.0, total USD 19.99, paid by card (Stripe) (the same total was shown on 5 October 2026).",
+        "Fully Funded: \"round-trip international airfare support\", twin-shared 4-star hotel, meals, Forum participation, visa invitation letter and support. Partially Funded: the same without airfare.",
+        "Forum Admission listed at USD 399.00 (crossed-out USD 799.99); Self-Funded at USD 699.0 (crossed-out USD 999.99); visa invitation letter package USD 99.00 (crossed-out USD 299.99) (unchanged on 9 November 2026)."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Partially covered",
+        "accommodation": "Partially covered",
+        "meals": "Not specified",
+        "visa": "Partially covered",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": true,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "Fee required",
+      "participation_fee": "USD 399.00 (Forum Admission) or USD 699.0 (Self-Funded) for guaranteed seats, as listed on 12 and 26 October 2026",
+      "stipend": "Unknown / Not specified",
+      "age_min": 16,
+      "age_max": 46,
+      "age_requirement": "16 to 46 years old",
+      "experience_level": "None required",
+      "experience_requirement": "Unknown / Not specified",
+      "education_requirement": "Unknown / Not specified",
+      "nationality_requirements": [
+        "Open to young leaders from all countries"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "Unknown / Not specified",
+      "eligibility": [
+        "Aged 16 to 46",
+        "No prior experience required"
+      ],
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [],
+      "official_application_url": "",
+      "official_information_url": "https://thecgdl.org/ygf2027/",
+      "source_url": "https://thecgdl.org/ygf2027/",
+      "source_type": "Official",
+      "source_confidence": "LOW",
+      "verification": "PARTIALLY VERIFIED",
+      "sources": [
+        {
+          "label": "CGDL: Youth Global Forum 2027 (read 9 November 2026)",
+          "url": "https://thecgdl.org/ygf2027/",
+          "type": "Official"
+        },
+        {
+          "label": "Organiser's paid application form (listed for reference, not an endorsement) (read 9 November 2026)",
+          "url": "https://thecgdl.org/youth-global-forum-2027-funded-category-form/",
+          "type": "Official"
+        },
+        {
+          "label": "Afri-Carrières",
+          "url": "https://afri-carrieres.com/opportunites/youth-global-forum-2027/",
+          "type": "Aggregator"
+        }
+      ],
+      "potential_issues": [
+        "Pay-to-apply: USD 16.99 plus USD 3.0 in charges (USD 19.99 total on 9 November 2026) must be paid to apply for a 'funded' seat",
+        "Guaranteed seats are sold (USD 399 to 699, shown as discounts from USD 799.99 and 999.99)",
+        "Funded seats are 70 of 250",
+        "The funded-application deadline moved from 18 to 20 November 2026 between 5 and 12 October",
+        "Assistance is offered via WhatsApp",
+        "One of the contact phone numbers on the page uses the +1 (555) prefix, which is not a real assigned area code",
+        "The organiser (CGDL, Toronto) was not independently verified",
+        "A paid 'visa invitation letter' package is sold (USD 99.00, shown as a discount from USD 299.99)"
+      ],
+      "benefits": [],
+      "action": "Be cautious: applying for a funded seat costs money and most seats are sold; do not pay unless you accept losing the fee.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-10-05",
+      "notes": "",
+      "archive_id": "youth-global-forum-2027-paris@2026-11-20",
+      "archived_on": "2026-12-05"
     }
   ]
 }
