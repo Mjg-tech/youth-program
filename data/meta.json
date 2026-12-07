@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-06T14:40:20Z",
+  "last_refresh": "2026-12-07T17:30:01Z",
   "counts": {
-    "total": 72,
-    "archived": 38,
+    "total": 71,
+    "archived": 39,
     "by_status": {
       "OPEN": 18,
       "CLOSING SOON": 2,
       "UPCOMING": 32,
-      "DEADLINE PASSED": 7,
+      "DEADLINE PASSED": 6,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -16,7 +16,7 @@
       "Paid": 3,
       "Fully Funded": 6,
       "Substantially Funded": 2,
-      "Partially Funded": 5,
+      "Partially Funded": 4,
       "Travel Funded": 3,
       "Participation Funded": 4,
       "Free": 8,
@@ -25,13 +25,13 @@
       "Funding Unclear": 38
     },
     "by_verification": {
-      "VERIFIED": 25,
+      "VERIFIED": 24,
       "PARTIALLY VERIFIED": 38,
       "NEEDS VERIFICATION": 9
     },
     "in_kinshasa": 17,
-    "remote": 18,
-    "fee_required": 4
+    "remote": 17,
+    "fee_required": 3
   },
   "deadline_buckets": {
     "30": [
@@ -51,9 +51,9 @@
     "1": []
   },
   "watch": {
-    "checked": 60,
-    "ok": 56,
-    "blocked_or_unreachable": 4,
+    "checked": 59,
+    "ok": 57,
+    "blocked_or_unreachable": 2,
     "dead": 0
   },
   "flags": [
