@@ -45,6 +45,7 @@ def lifecycle(db: dict, archive: dict, today: dt.date, changes: list[dict]) -> N
             rec["last_cycle_deadline"] = closed
             rec["deadline_text"] = f"Last cycle closed on {closed}. Next cycle not announced yet."
             rec["application_deadline"] = rec["deadline_utc"] = rec["opens_on"] = ""
+            rec["open_now"] = False            # the cycle is over: never show it as "open"
             if not rec.get("expected_next_cycle"):
                 rec["expected_next_cycle"] = f"Recurring programme; previous cycle closed on {closed}."
             if rec.get("verification") == "VERIFIED":
