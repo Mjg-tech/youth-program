@@ -3040,17 +3040,17 @@
       "delivery_mode": "Online",
       "program_dates": "Starts January 2027; eight months",
       "duration": "8 months",
-      "application_deadline": "2026-11-23",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "\"Applications deadline: November 23, 2026\" (GTF mentees application page, read 9 November 2026); no time or time zone given.",
+      "deadline_text": "Last cycle closed on 2026-11-23. Next cycle not announced yet.",
       "deadline_timezone": "",
       "opens_on": "",
-      "open_now": true,
+      "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-23.",
+      "last_cycle_deadline": "2026-11-23",
+      "status": "UPCOMING",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "The GTF pages read on 2 November 2026 mention no fee and no payment to mentees; mentors are described as \"volunteering their time\".",
@@ -3143,7 +3143,7 @@
       "action": "Read the GTF guidelines and FAQ and submit the mentee application with a motivation letter before 23 November 2026 if you are 18-29 (Telemachus) or a woman over 22 (Athena).",
       "last_verified": "2026-11-09",
       "date_discovered": "2026-11-02",
-      "notes": "Marked PARTIALLY VERIFIED because funding/cost is not stated on the official pages; deadline and eligibility were read there."
+      "notes": "Marked PARTIALLY VERIFIED because funding/cost is not stated on the official pages; deadline and eligibility were read there. [auto 2026-12-08] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens."
     },
     {
       "id": "hp-life-free-online-courses",
@@ -8025,5 +8025,5 @@
       "notes": ""
     }
   ],
-  "status_computed_on": "2026-12-07"
+  "status_computed_on": "2026-12-08"
 }

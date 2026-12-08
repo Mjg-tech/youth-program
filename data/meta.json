@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-07T17:30:01Z",
+  "last_refresh": "2026-12-08T17:07:56Z",
   "counts": {
     "total": 71,
-    "archived": 39,
+    "archived": 40,
     "by_status": {
       "OPEN": 18,
       "CLOSING SOON": 2,
-      "UPCOMING": 32,
-      "DEADLINE PASSED": 6,
+      "UPCOMING": 33,
+      "DEADLINE PASSED": 5,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -38,6 +38,7 @@
       "african-union-commission-internship-programme-2026",
       "fao-regional-office-africa-internship-2027",
       "fao-regional-volunteer-programme-2027",
+      "green-institute-officially-green-fellowship-2027",
       "unesco-internship-programme",
       "unfpa-global-internship-roster-2026",
       "unfpa-supply-chain-internship-roster-2026-copenhagen"
@@ -60,7 +61,7 @@
     {
       "id": "african-union-youth-volunteer-corps",
       "type": "source_changed",
-      "since": "2026-12-05",
+      "since": "2026-12-08",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -108,7 +109,7 @@
     {
       "id": "african-union-commission-internship-programme-2026",
       "type": "source_changed",
-      "since": "2026-12-05",
+      "since": "2026-12-08",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {

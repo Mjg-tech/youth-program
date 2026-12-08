@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "programs": [
     {
       "id": "koica-youth-leaders-programme-2026-2027",
@@ -4432,6 +4432,134 @@
       "notes": "",
       "archive_id": "global-solvers-accelerator-2027@2026-11-22",
       "archived_on": "2026-12-07"
+    },
+    {
+      "id": "gtf-telemachus-athena-mentoring-2027",
+      "title": "Telemachus & Athena Mentoring Programmes 2027 (Global Thinkers Forum)",
+      "organization": "Global Thinkers Forum (GTF), a London-based non-profit",
+      "overview": "An eight-month online mentoring programme starting in January 2027 that pairs each mentee with a volunteer mentor from fields such as public policy, business, entrepreneurship, media, academia, non-profit and science. Telemachus is for young people aged 18-29 from anywhere in the world; Athena is for women aged over 22 with no upper age limit. Mentor and mentee meet virtually at least once a month; mentees receive a completion certificate and can take an optional 3-month internship with GTF.",
+      "category": [
+        "Leadership",
+        "Training"
+      ],
+      "audience": [
+        "university-student",
+        "recent-graduate",
+        "graduate",
+        "young-professional"
+      ],
+      "country": "Online",
+      "city": "",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "Starts January 2027; eight months",
+      "duration": "8 months",
+      "application_deadline": "2026-11-23",
+      "deadline_utc": "",
+      "deadline_text": "\"Applications deadline: November 23, 2026\" (GTF mentees application page, read 9 November 2026); no time or time zone given.",
+      "deadline_timezone": "",
+      "opens_on": "",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "The GTF pages read on 2 November 2026 mention no fee and no payment to mentees; mentors are described as \"volunteering their time\".",
+        "GTF FAQ: \"You will also earn an optional 3-month internship with GTF\" (pay for that internship not stated)."
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Not specified",
+        "flight": "Not applicable",
+        "accommodation": "Not applicable",
+        "meals": "Not applicable",
+        "visa": "Not applicable",
+        "insurance": "Not applicable",
+        "local_transport": "Not applicable"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "No fee stated",
+      "stipend": "None stated",
+      "age_min": 18,
+      "age_max": 29,
+      "age_requirement": "Telemachus: \"a young individual between 18-29\"; Athena: \"women above the age of 22 and without age limit\"",
+      "experience_level": "None required",
+      "experience_requirement": "No minimum stated. GTF: \"Applicants with fluent command of English, who have completed a Bachelor's degree or have equally-relevant professional experience of a minimum of 5 years will be prioritised.\"",
+      "education_requirement": "None required; holders of a bachelor's degree (or 5 years of relevant experience) are prioritised",
+      "nationality_requirements": [],
+      "drc_eligible": "Yes",
+      "language_requirement": "Fluent English is prioritised (mentoring is in English; Arabic may be possible only for Athena MENA)",
+      "eligibility": [
+        "Telemachus: aged 18-29, from any country",
+        "Athena: women aged over 22, no upper age limit",
+        "Priority to fluent English speakers with a bachelor's degree or at least 5 years of relevant experience",
+        "Mentees who already took part in a cycle cannot take part again"
+      ],
+      "other_requirements": [
+        "At least one virtual meeting with the mentor each month for eight months",
+        "Motivation, commitment and critical thinking"
+      ],
+      "documents_required": [
+        "Motivation letter explaining what you want to achieve and why you want to be mentored"
+      ],
+      "application_process": [
+        "Complete the form on the GTF mentees application page before 23 November 2026, or email the motivation letter as described on the GTF guidelines"
+      ],
+      "official_application_url": "https://globalthinkersmentors.org/mentees-application",
+      "official_information_url": "https://globalthinkersmentors.org/",
+      "source_url": "https://globalthinkersmentors.org/mentees-application",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "PARTIALLY VERIFIED",
+      "sources": [
+        {
+          "label": "Global Thinkers Mentors: mentees application, 2027 cycle (read 9 November 2026)",
+          "url": "https://globalthinkersmentors.org/mentees-application",
+          "type": "Official"
+        },
+        {
+          "label": "Global Thinkers Mentors: home page, guidelines (read 2 November 2026)",
+          "url": "https://globalthinkersmentors.org/",
+          "type": "Official"
+        },
+        {
+          "label": "Global Thinkers Mentors: FAQ (read 2 November 2026)",
+          "url": "https://globalthinkersmentors.org/faq",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunity Desk listing (read 2 November 2026)",
+          "url": "https://opportunitydesk.org/2026/10/30/telemachus-athena-mentoring-programme-2027/",
+          "type": "Aggregator"
+        }
+      ],
+      "potential_issues": [
+        "Funding and cost are not stated either way on the pages read; no fee is mentioned",
+        "Deadline has no time or time zone",
+        "Mentoring is not a qualification: GTF says it \"is by no means a certificate, a qualification or a degree\" (a completion certificate is given)"
+      ],
+      "benefits": [
+        "Eight months of one-to-one mentoring",
+        "Programme completion certificate",
+        "Membership of the GTF community",
+        "Optional 3-month internship with GTF"
+      ],
+      "action": "Read the GTF guidelines and FAQ and submit the mentee application with a motivation letter before 23 November 2026 if you are 18-29 (Telemachus) or a woman over 22 (Athena).",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-11-02",
+      "notes": "Marked PARTIALLY VERIFIED because funding/cost is not stated on the official pages; deadline and eligibility were read there.",
+      "archive_id": "gtf-telemachus-athena-mentoring-2027@2026-11-23",
+      "archived_on": "2026-12-08"
     }
   ]
 }
