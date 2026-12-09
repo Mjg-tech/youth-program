@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-08T17:07:56Z",
+  "last_refresh": "2026-12-09T19:23:48Z",
   "counts": {
     "total": 71,
     "archived": 40,
@@ -53,8 +53,8 @@
   },
   "watch": {
     "checked": 59,
-    "ok": 57,
-    "blocked_or_unreachable": 2,
+    "ok": 56,
+    "blocked_or_unreachable": 3,
     "dead": 0
   },
   "flags": [
@@ -79,7 +79,7 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-12-05",
+      "since": "2026-12-09",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
