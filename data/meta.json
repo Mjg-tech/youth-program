@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-09T19:23:48Z",
+  "last_refresh": "2026-12-10T21:18:15Z",
   "counts": {
     "total": 71,
     "archived": 40,
@@ -61,7 +61,7 @@
     {
       "id": "african-union-youth-volunteer-corps",
       "type": "source_changed",
-      "since": "2026-12-08",
+      "since": "2026-12-10",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -79,13 +79,13 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-12-09",
+      "since": "2026-12-10",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
       "id": "icann-fellowship",
       "type": "source_changed",
-      "since": "2026-11-11",
+      "since": "2026-12-10",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -103,13 +103,13 @@
     {
       "id": "obama-foundation-leaders",
       "type": "source_changed",
-      "since": "2026-12-05",
+      "since": "2026-12-10",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
       "id": "african-union-commission-internship-programme-2026",
       "type": "source_changed",
-      "since": "2026-12-08",
+      "since": "2026-12-10",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -121,7 +121,7 @@
     {
       "id": "mcw-global-young-leaders-fellowship-2027",
       "type": "source_changed",
-      "since": "2026-12-05",
+      "since": "2026-12-10",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
