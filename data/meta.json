@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-10T21:18:15Z",
+  "last_refresh": "2026-12-11T22:21:31Z",
   "counts": {
     "total": 71,
     "archived": 40,
@@ -36,6 +36,7 @@
   "deadline_buckets": {
     "30": [
       "african-union-commission-internship-programme-2026",
+      "earth-prize-2027",
       "fao-regional-office-africa-internship-2027",
       "fao-regional-volunteer-programme-2027",
       "green-institute-officially-green-fellowship-2027",
@@ -43,25 +44,25 @@
       "unfpa-global-internship-roster-2026",
       "unfpa-supply-chain-internship-roster-2026-copenhagen"
     ],
-    "14": [
+    "14": [],
+    "7": [
       "allianz-social-shifters-movenow-challenge-2026",
       "internet-society-fellowship-2027"
     ],
-    "7": [],
     "3": [],
     "1": []
   },
   "watch": {
     "checked": 59,
-    "ok": 56,
-    "blocked_or_unreachable": 3,
+    "ok": 57,
+    "blocked_or_unreachable": 2,
     "dead": 0
   },
   "flags": [
     {
       "id": "african-union-youth-volunteer-corps",
       "type": "source_changed",
-      "since": "2026-12-10",
+      "since": "2026-12-11",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
