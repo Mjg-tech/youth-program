@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-11T22:21:31Z",
+  "last_refresh": "2026-12-12T21:00:42Z",
   "counts": {
     "total": 71,
     "archived": 40,
@@ -54,8 +54,8 @@
   },
   "watch": {
     "checked": 59,
-    "ok": 57,
-    "blocked_or_unreachable": 2,
+    "ok": 56,
+    "blocked_or_unreachable": 3,
     "dead": 0
   },
   "flags": [
