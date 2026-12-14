@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-13T20:18:46Z",
+  "last_refresh": "2026-12-14T23:20:08Z",
   "counts": {
     "total": 71,
     "archived": 40,
@@ -54,8 +54,8 @@
   },
   "watch": {
     "checked": 59,
-    "ok": 56,
-    "blocked_or_unreachable": 3,
+    "ok": 57,
+    "blocked_or_unreachable": 2,
     "dead": 0
   },
   "flags": [
@@ -80,13 +80,13 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-12-10",
+      "since": "2026-12-14",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
       "id": "icann-fellowship",
       "type": "source_changed",
-      "since": "2026-12-10",
+      "since": "2026-12-14",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
