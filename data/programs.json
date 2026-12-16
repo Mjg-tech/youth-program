@@ -846,17 +846,17 @@
       "delivery_mode": "In-person",
       "program_dates": "January 2027 intake; the start date is not stated on the pages read",
       "duration": "A bachelor's degree: the scholarship holds for the minimum time needed to complete it",
-      "application_deadline": "2026-11-30",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "\"Applications closes\" \"30 November 2026\" for the January 2027 intake (ALU 'Apply Now' page, read 9 November 2026); no time or time zone is stated. The pages give no separate scholarship deadline: financial aid is requested during the application (stage 3, Finances).",
+      "deadline_text": "Last cycle closed on 2026-11-30. Next cycle not announced yet.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-30.",
+      "last_cycle_deadline": "2026-11-30",
+      "status": "UPCOMING",
       "funding_type": "Fully Funded",
       "funding_details": [
         "ALU (Financial Aid page): \"Scholarships offered at ALU are full-ride scholarships covering full tuition and additional financial support throughout the scholars' journey at ALU (terms and conditions may vary depending on the scholarship contract/ partnering donor).\"",
@@ -910,7 +910,7 @@
       "source_url": "https://www.alueducation.com/mastercard-foundation-scholars-program-at-alu/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "ALU: Mastercard Foundation Scholars Program at ALU (read 9 November 2026)",
@@ -937,7 +937,7 @@
       "action": "Read ALU's Apply Now page and apply for the January 2027 intake before 30 November 2026, requesting financial aid in the finances stage if you cannot afford the tuition.",
       "last_verified": "2026-11-09",
       "date_discovered": "2026-11-02",
-      "notes": ""
+      "notes": "[auto 2026-12-16] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens."
     },
     {
       "id": "alx-sponsored-programmes",
@@ -3484,17 +3484,17 @@
       "delivery_mode": "Online",
       "program_dates": "Eight-month programme: Phase 1 Explore (January-February), Phase 2 Ignite (March-April), Phase 3 Launch and Fellowship (May-August), graduation in August (year not stated on the page)",
       "duration": "Unknown / Not specified",
-      "application_deadline": "2026-12-01",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "\"Apply By December 1, 2026\" (Queen's University programme page, read 9 November 2026; the button links to the Qualtrics application form). No time or time zone stated. The same page also still shows a link \"Sign up to be notified when applications launch!\"",
+      "deadline_text": "Last cycle closed on 2026-12-01. Next cycle not announced yet.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-01.",
+      "last_cycle_deadline": "2026-12-01",
+      "status": "UPCOMING",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "Queen's page: \"Up to 60 Fellows will be selected in the final phase to receive a stipend of $500 CAD\"; the timeline on the same page says Fellows \"will receive a USD 350 stipend\"",
@@ -3548,7 +3548,7 @@
       "source_url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "Queen's University: Jim Leech Mastercard Foundation Fellowship (read 9 November 2026)",
@@ -3576,7 +3576,7 @@
       "action": "Read the official page, then apply through the Qualtrics form before 1 December 2026.",
       "last_verified": "2026-11-09",
       "date_discovered": "2026-10-02",
-      "notes": "",
+      "notes": "[auto 2026-12-16] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "jim leech"
       ]
@@ -4090,17 +4090,17 @@
       "delivery_mode": "In-person",
       "program_dates": "1 May to 31 August 2027, Washington, D.C.",
       "duration": "Four months",
-      "application_deadline": "2026-11-30",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "\"Applications: November 30, 2026\"; \"Recommendation Letters: December 4, 2026\" (NED Hurford Youth Fellows page, read 9 November 2026). No time or time zone stated.",
+      "deadline_text": "Last cycle closed on 2026-11-30. Next cycle not announced yet.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-30.",
+      "last_cycle_deadline": "2026-11-30",
+      "status": "UPCOMING",
       "funding_type": "Fully Funded",
       "funding_details": [
         "\"Each fellow receives a monthly stipend for living expenses, basic health insurance coverage, and roundtrip economy-class travel to and from Washington, D.C., at the beginning and end of the fellowship. Stipends are calculated to cover a short-term furnished rental apartment, food, local transportation, and other necessities.\"",
@@ -4158,7 +4158,7 @@
       "source_url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "NED: Hurford Youth Fellows Program, 2027 call (read 9 November 2026)",
@@ -4190,7 +4190,7 @@
       "action": "Read NED's Hurford page and apply through NED's fellowship application system by 30 November 2026, with recommendation letters by 4 December.",
       "last_verified": "2026-11-09",
       "date_discovered": "2026-11-09",
-      "notes": ""
+      "notes": "[auto 2026-12-16] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens."
     },
     {
       "id": "novartis-next-generation-scientist-2027",
@@ -7026,17 +7026,17 @@
       "delivery_mode": "Online",
       "program_dates": "2027-2028 term",
       "duration": "1 year, with the possibility to reapply for a second year",
-      "application_deadline": "2026-11-30",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "Reported by secondary sources: \"Deadline: November 30, 2026\" (Opportunity Desk, re-read 9 November 2026; also Opportunities for Africans), no time stated. On 9 November 2026 the official WFF Youth Policy Board page no longer showed the heading \"Open Call for Applications\" but still offered \"Join the Youth Policy Board!\" with a link to the application form and the 2027-2028 Terms of Reference; neither shows a deadline. The form is an embedded Microsoft Form that automated readers cannot load.",
+      "deadline_text": "Last cycle closed on 2026-11-30. Next cycle not announced yet.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
-      "open_now": true,
+      "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-30.",
+      "last_cycle_deadline": "2026-11-30",
+      "status": "UPCOMING",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "The 2027-2028 Terms of Reference read on 26 October 2026 do not mention any stipend, payment or travel funding."
@@ -7126,7 +7126,7 @@
       "action": "Read the 2027-2028 Terms of Reference on the WFF Youth Policy Board page and confirm the deadline on the application form before applying.",
       "last_verified": "2026-11-09",
       "date_discovered": "2026-10-26",
-      "notes": "The ToR text contains a typo ('For the 2026–2027 term' in the thematic duties section); the cohort is 2027-2028."
+      "notes": "The ToR text contains a typo ('For the 2026–2027 term' in the thematic duties section); the cohort is 2027-2028. [auto 2026-12-16] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens."
     },
     {
       "id": "wfp-drc-internships-kinshasa",
@@ -8025,5 +8025,5 @@
       "notes": ""
     }
   ],
-  "status_computed_on": "2026-12-14"
+  "status_computed_on": "2026-12-16"
 }

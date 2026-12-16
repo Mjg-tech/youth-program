@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "programs": [
     {
       "id": "koica-youth-leaders-programme-2026-2027",
@@ -4560,6 +4560,488 @@
       "notes": "Marked PARTIALLY VERIFIED because funding/cost is not stated on the official pages; deadline and eligibility were read there.",
       "archive_id": "gtf-telemachus-athena-mentoring-2027@2026-11-23",
       "archived_on": "2026-12-08"
+    },
+    {
+      "id": "alu-mastercard-foundation-scholars-january-2027",
+      "title": "African Leadership University (ALU) Rwanda: Mastercard Foundation Scholars Program, January 2027 intake",
+      "organization": "African Leadership University (ALU), with the Mastercard Foundation",
+      "overview": "A full-ride undergraduate scholarship at ALU in Kigali, Rwanda (BSc Software Engineering, Entrepreneurial Leadership, or International Business and Trade) for talented young Africans aged 26 and below who cannot afford the tuition (USD 3,000 to 4,000 a year). Financial aid is requested inside the ALU application for the January 2027 intake, which closes on 30 November 2026. ALU says it charges no application fee.",
+      "category": [
+        "Other"
+      ],
+      "audience": [
+        "secondary-school",
+        "university-student"
+      ],
+      "country": "Rwanda",
+      "city": "Kigali",
+      "location_type": "Abroad in Africa",
+      "delivery_mode": "In-person",
+      "program_dates": "January 2027 intake; the start date is not stated on the pages read",
+      "duration": "A bachelor's degree: the scholarship holds for the minimum time needed to complete it",
+      "application_deadline": "2026-11-30",
+      "deadline_utc": "",
+      "deadline_text": "\"Applications closes\" \"30 November 2026\" for the January 2027 intake (ALU 'Apply Now' page, read 9 November 2026); no time or time zone is stated. The pages give no separate scholarship deadline: financial aid is requested during the application (stage 3, Finances).",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Fully Funded",
+      "funding_details": [
+        "ALU (Financial Aid page): \"Scholarships offered at ALU are full-ride scholarships covering full tuition and additional financial support throughout the scholars' journey at ALU (terms and conditions may vary depending on the scholarship contract/ partnering donor).\"",
+        "ALU (Apply Now page): tuition is USD 3,000 a year for the BEL and BSE degrees and USD 4,000 for IBT; \"Scholarships and grants are available to those with significant financial need.\"",
+        "ALU on its own grants (not the scholarship): they \"apply to tuition fees only\" and \"other costs of attending ALU will not be covered by a grant offer\"."
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Not specified",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "Tuition of USD 3,000 a year (BEL and BSE) or USD 4,000 (IBT) unless a scholarship or grant is awarded",
+      "stipend": "Unknown / Not specified",
+      "age_min": null,
+      "age_max": 26,
+      "age_requirement": "\"Aged 26 and below\" (ALU scholarship eligibility)",
+      "experience_level": "Not stated",
+      "experience_requirement": "Unknown / Not specified",
+      "education_requirement": "Applicants must first meet ALU's admission requirements, which are not listed on the pages read",
+      "nationality_requirements": [
+        "Open to individuals \"across the African continent\" (ALU wording)"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "Unknown / Not specified",
+      "eligibility": [
+        "Meet ALU's admission requirements, then request financial aid inside the application",
+        "Be unable to afford ALU tuition, with documents that prove financial need and socio-economic disadvantage",
+        "Aged 26 and below",
+        "Especially encouraged: young women, refugees and displaced people, people with disabilities, and active contributors in their communities"
+      ],
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Stage 1, a short introduction form; stage 2, additional information and documents; stage 3, finances, where you find out whether you qualify to apply for ALU financial aid (ALU Apply Now page)"
+      ],
+      "official_application_url": "https://www.alueducation.com/apply-now/",
+      "official_information_url": "https://www.alueducation.com/mastercard-foundation-scholars-program-at-alu/",
+      "source_url": "https://www.alueducation.com/mastercard-foundation-scholars-program-at-alu/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "ALU: Mastercard Foundation Scholars Program at ALU (read 9 November 2026)",
+          "url": "https://www.alueducation.com/mastercard-foundation-scholars-program-at-alu/",
+          "type": "Official"
+        },
+        {
+          "label": "ALU: Financial Aid, scholarships and grants (read 2 November 2026)",
+          "url": "https://www.alueducation.com/financial-aid-at-alu/",
+          "type": "Official"
+        },
+        {
+          "label": "ALU: Apply Now, January 2027 intake closes 30 November 2026 (read 9 November 2026)",
+          "url": "https://www.alueducation.com/apply-now/",
+          "type": "Official"
+        }
+      ],
+      "potential_issues": [
+        "A degree programme in Kigali, Rwanda; scholarships are limited per intake and go primarily to applicants with demonstrated financial need, so not every eligible applicant receives aid",
+        "ALU says terms vary by scholarship contract or donor, and its own grants cover tuition only",
+        "ALU warns that nobody may charge a fee to help with an application; report anyone who asks for money"
+      ],
+      "benefits": [],
+      "action": "Read ALU's Apply Now page and apply for the January 2027 intake before 30 November 2026, requesting financial aid in the finances stage if you cannot afford the tuition.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-11-02",
+      "notes": "",
+      "archive_id": "alu-mastercard-foundation-scholars-january-2027@2026-11-30",
+      "archived_on": "2026-12-16"
+    },
+    {
+      "id": "jim-leech-mastercard-foundation-fellowship-2027",
+      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
+      "organization": "Dunin-Deshpande Queen's Innovation Centre, Queen's University, with the Mastercard Foundation",
+      "overview": "Eight-month online entrepreneurship programme for African students and recent graduates, with courses, coaching and micro-credentials from Queen's University. Apply by 1 December 2026.",
+      "category": [
+        "Entrepreneurship",
+        "Fellowship",
+        "Training"
+      ],
+      "audience": [
+        "university-student",
+        "recent-graduate",
+        "entrepreneur"
+      ],
+      "country": "Online",
+      "city": "Online",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "Eight-month programme: Phase 1 Explore (January-February), Phase 2 Ignite (March-April), Phase 3 Launch and Fellowship (May-August), graduation in August (year not stated on the page)",
+      "duration": "Unknown / Not specified",
+      "application_deadline": "2026-12-01",
+      "deadline_utc": "",
+      "deadline_text": "\"Apply By December 1, 2026\" (Queen's University programme page, read 9 November 2026; the button links to the Qualtrics application form). No time or time zone stated. The same page also still shows a link \"Sign up to be notified when applications launch!\"",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Queen's page: \"Up to 60 Fellows will be selected in the final phase to receive a stipend of $500 CAD\"; the timeline on the same page says Fellows \"will receive a USD 350 stipend\"",
+        "Queen's page: \"Opportunities to pitch for prizes of up to $15,000 CAD in the pitch competition at the end of the program\"",
+        "\"All Queen's University digital badges and certificates are provided free of charge\"; the page does not mention an application or programme fee"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Partially covered",
+        "flight": "Not applicable",
+        "accommodation": "Not applicable",
+        "meals": "Not applicable",
+        "visa": "Not applicable",
+        "insurance": "Not applicable",
+        "local_transport": "Not applicable"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "None",
+      "stipend": "Up to 60 Fellows in the final phase: \"$500 CAD\" in one section of the page, \"USD 350\" in the timeline section",
+      "age_min": null,
+      "age_max": null,
+      "age_requirement": "Unknown / Not specified",
+      "experience_level": "Not stated",
+      "experience_requirement": "Unknown / Not specified",
+      "education_requirement": "Current student or recent graduate",
+      "nationality_requirements": [
+        "African students and recent graduates; no country list on the page read"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "English, with language support for French-speaking learners",
+      "eligibility": [
+        "Students and recent graduates from all academic disciplines and any post-secondary institution in Africa",
+        "Already building a business or just exploring a new idea",
+        "Willing to dedicate at least 10 hours per week; fully virtual, at your own pace, but assignment deadlines must be met",
+        "Assignments and pitches must be completed in English (applicants not fluent in English may form a team with someone who is)"
+      ],
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Apply online by 1 December 2026"
+      ],
+      "official_application_url": "https://queensu.qualtrics.com/jfe/form/SV_2skpzGTY6MedJJk",
+      "official_information_url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+      "source_url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "Queen's University: Jim Leech Mastercard Foundation Fellowship (read 9 November 2026)",
+          "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+          "type": "Official"
+        },
+        {
+          "label": "Official application form (Qualtrics), linked from the Queen's page (opened 2 November 2026; content loads only with JavaScript)",
+          "url": "https://queensu.qualtrics.com/jfe/form/SV_2skpzGTY6MedJJk",
+          "type": "Official"
+        }
+      ],
+      "potential_issues": [
+        "Definition of 'recent graduate' to confirm on the application form",
+        "Needs regular internet access over eight months, though content is downloadable",
+        "The stipend is given as CAD 500 in one place and USD 350 in another on the same page (read 2 November 2026)",
+        "The page links to a Queen's University fraud alert targeting international students: apply only through the official Queen's page and form",
+        "The page shows both \"Apply By December 1, 2026\" and \"Sign up to be notified when applications launch!\""
+      ],
+      "benefits": [
+        "Micro-credentials from Queen's University",
+        "Coaches and mentors",
+        "French-language support"
+      ],
+      "action": "Read the official page, then apply through the Qualtrics form before 1 December 2026.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-10-02",
+      "notes": "",
+      "match_keywords": [
+        "jim leech"
+      ],
+      "archive_id": "jim-leech-mastercard-foundation-fellowship-2027@2026-12-01",
+      "archived_on": "2026-12-16"
+    },
+    {
+      "id": "ned-hurford-youth-fellows-2027",
+      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington, D.C.)",
+      "organization": "International Forum for Democratic Studies, National Endowment for Democracy (NED)",
+      "overview": "A four-month residential fellowship in Washington, D.C. (1 May to 31 August 2027) for up to three young democracy activists aged 30 or younger from anywhere in the world, who each pursue a project on a democratic challenge in their country. Stipend, basic health insurance and return travel are provided.",
+      "category": [
+        "Fellowship",
+        "Leadership"
+      ],
+      "audience": [
+        "young-professional",
+        "graduate"
+      ],
+      "country": "United States",
+      "city": "Washington, D.C.",
+      "location_type": "Abroad outside Africa",
+      "delivery_mode": "In-person",
+      "program_dates": "1 May to 31 August 2027, Washington, D.C.",
+      "duration": "Four months",
+      "application_deadline": "2026-11-30",
+      "deadline_utc": "",
+      "deadline_text": "\"Applications: November 30, 2026\"; \"Recommendation Letters: December 4, 2026\" (NED Hurford Youth Fellows page, read 9 November 2026). No time or time zone stated.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Fully Funded",
+      "funding_details": [
+        "\"Each fellow receives a monthly stipend for living expenses, basic health insurance coverage, and roundtrip economy-class travel to and from Washington, D.C., at the beginning and end of the fellowship. Stipends are calculated to cover a short-term furnished rental apartment, food, local transportation, and other necessities.\"",
+        "Family members' travel and living costs are not covered; visa costs are not mentioned."
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Covered",
+        "flight": "Covered",
+        "accommodation": "Covered",
+        "meals": "Covered",
+        "visa": "Not specified",
+        "insurance": "Covered",
+        "local_transport": "Covered"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": true,
+      "meals_funded": true,
+      "visa_funded": false,
+      "insurance_funded": true,
+      "local_transport_funded": true,
+      "application_fee": "No fee stated",
+      "participation_fee": "None mentioned",
+      "stipend": "Monthly stipend calculated to cover a furnished rental, food, local transport and other necessities (amount not stated)",
+      "age_min": null,
+      "age_max": 30,
+      "age_requirement": "30 years of age or younger",
+      "experience_level": "Some experience needed",
+      "experience_requirement": "\"Demonstrate a commitment to—and experience in—advancing youth participation in democracy\"",
+      "education_requirement": "None stated",
+      "nationality_requirements": [
+        "\"emerging youth leaders from around the world\"; no nationality condition stated"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "Not stated; the project product may be created in English or another language",
+      "eligibility": [
+        "30 years of age or younger",
+        "Commitment to and experience in advancing youth participation in democracy",
+        "Leaders of civic organisations, human rights groups and democracy initiatives are especially encouraged",
+        "A project on a democratic challenge in your country or region and what it means for young people"
+      ],
+      "other_requirements": [],
+      "documents_required": [
+        "Online application",
+        "Recommendation letters (due 4 December 2026)"
+      ],
+      "application_process": [
+        "Create an account on NED's fellowship application system and apply for the Hurford Youth Fellowship by 30 November 2026",
+        "Recommendation letters by 4 December 2026",
+        "Up to three fellows are selected"
+      ],
+      "official_application_url": "https://hurford.nedfellowships.org/",
+      "official_information_url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+      "source_url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "NED: Hurford Youth Fellows Program, 2027 call (read 9 November 2026)",
+          "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+          "type": "Official"
+        },
+        {
+          "label": "NED Fellowships online application system: 'The Hurford Youth Fellowship is intended for early-career candidates who are 30 years old or younger' (read 9 November 2026)",
+          "url": "https://hurford.nedfellowships.org/",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunities for Africans listing that led to the official page (read 9 November 2026)",
+          "url": "https://www.opportunitiesforafricans.com/the-hurford-youth-fellows-program-2027/",
+          "type": "Aggregator"
+        }
+      ],
+      "potential_issues": [
+        "Only up to three fellows worldwide",
+        "Requires proven experience in youth democracy work",
+        "A U.S. visa is needed; visa costs are not mentioned",
+        "No time or time zone is given for the deadline"
+      ],
+      "benefits": [
+        "Four months in residence at NED in Washington, D.C.",
+        "Mentoring by NED staff, seminars and networking",
+        "Stipend, basic health insurance and return travel"
+      ],
+      "action": "Read NED's Hurford page and apply through NED's fellowship application system by 30 November 2026, with recommendation letters by 4 December.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-11-09",
+      "notes": "",
+      "archive_id": "ned-hurford-youth-fellows-2027@2026-11-30",
+      "archived_on": "2026-12-16"
+    },
+    {
+      "id": "wff-youth-policy-board-2027-2028",
+      "title": "World Food Forum Youth Policy Board 2027-2028",
+      "organization": "World Food Forum (WFF) Youth Initiative, Food and Agriculture Organization of the United Nations (FAO)",
+      "overview": "A one-year (renewable once) volunteer board of 40 young people aged 18 to 35 who lead regional and thematic youth consultations on agrifood systems towards the 2028 FAO Regional Conferences. Open to high-school graduates who have completed or are enrolled in a bachelor's degree, nationals of an FAO Member State, with C1 English, about 25 hours a month and a weekly one-hour meeting.",
+      "category": [
+        "Leadership",
+        "Youth Programme",
+        "Volunteering"
+      ],
+      "audience": [
+        "university-student",
+        "recent-graduate",
+        "graduate",
+        "young-professional"
+      ],
+      "country": "Remote (global)",
+      "city": "Unknown / Not specified",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "2027-2028 term",
+      "duration": "1 year, with the possibility to reapply for a second year",
+      "application_deadline": "2026-11-30",
+      "deadline_utc": "",
+      "deadline_text": "Reported by secondary sources: \"Deadline: November 30, 2026\" (Opportunity Desk, re-read 9 November 2026; also Opportunities for Africans), no time stated. On 9 November 2026 the official WFF Youth Policy Board page no longer showed the heading \"Open Call for Applications\" but still offered \"Join the Youth Policy Board!\" with a link to the application form and the 2027-2028 Terms of Reference; neither shows a deadline. The form is an embedded Microsoft Form that automated readers cannot load.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "The 2027-2028 Terms of Reference read on 26 October 2026 do not mention any stipend, payment or travel funding."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "No fee stated",
+      "participation_fee": "No fee stated",
+      "stipend": "Unknown / Not specified",
+      "age_min": 18,
+      "age_max": 35,
+      "age_requirement": "\"Be between 18 and 35 years as of 30 April 2027\"",
+      "experience_level": "Some experience needed",
+      "experience_requirement": "\"Have demonstrated experience, knowledge or strong engagement in agrifood systems, policy advocacy and youth empowerment\"; preference for experience in youth organisations or consultative youth processes",
+      "education_requirement": "Graduated from high school and either completed or enrolled in a bachelor's degree programme at the time of application",
+      "nationality_requirements": [
+        "Nationals of an FAO Member State (the DRC is listed among FAO's Member Nations on FAO's membership page, read 2 November 2026)"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "Spoken and written English at C1 level; fluency in other FAO official languages is an advantage",
+      "eligibility": [
+        "Aged 18 to 35 on 30 April 2027",
+        "High-school graduate who has completed or is enrolled in a bachelor's degree",
+        "National of an FAO Member State",
+        "English at C1 level",
+        "Available for at least one weekly 1-hour meeting between 09:00 and 18:00 CET/CEST and about 25 hours per month",
+        "Not employed by FAO, not an immediate family member of an FAO employee, and not a current or former YSG or YPB member"
+      ],
+      "other_requirements": [],
+      "documents_required": [
+        "Shortlisted candidates submit a CV, a letter of recommendation and a two-minute video"
+      ],
+      "application_process": [
+        "Apply through the online form on the WFF Youth Policy Board page",
+        "Four rounds: secretariat review, committee shortlist (CV, recommendation letter, two-minute video), evaluation by the outgoing YPB, interview"
+      ],
+      "official_application_url": "https://youth.world-food-forum.org/youth-assembly/youth-policy-board/form/en",
+      "official_information_url": "https://youth.world-food-forum.org/youth-assembly/youth-policy-board/en",
+      "source_url": "https://youth.world-food-forum.org/youth-assembly/youth-policy-board/en",
+      "source_type": "Official",
+      "source_confidence": "MEDIUM",
+      "verification": "PARTIALLY VERIFIED",
+      "sources": [
+        {
+          "label": "WFF Youth: Youth Policy Board page (\"Join the Youth Policy Board!\", link to the form) (read 9 November 2026)",
+          "url": "https://youth.world-food-forum.org/youth-assembly/youth-policy-board/en",
+          "type": "Official"
+        },
+        {
+          "label": "WFF: Youth Policy Board Terms of Reference, 2027-2028 cohort (PDF) (read 9 November 2026)",
+          "url": "https://youth.world-food-forum.org/docs/devworldfoodforumlibraries/track-youth-assembly/ypb-tors-2027-2028.pdf",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunity Desk: World Food Forum Youth Policy Board 2027-2028 (deadline) (read 9 November 2026)",
+          "url": "https://opportunitydesk.org/2026/10/23/world-food-forum-youth-policy-board-2027-2028/",
+          "type": "Aggregator"
+        },
+        {
+          "label": "FAO: Membership of FAO. The Democratic Republic of the Congo is listed among the Member Nations (read 2 November 2026)",
+          "url": "https://www.fao.org/legal/home/Membership-of-FAO/en",
+          "type": "Official"
+        }
+      ],
+      "potential_issues": [
+        "The 30 November 2026 deadline is reported by secondary sources only; it is not visible on the official page or in the Terms of Reference (re-checked 9 November 2026), and the embedded application form cannot be read automatically",
+        "No payment or funding is mentioned: treat it as an unpaid volunteer role unless the organiser says otherwise",
+        "C1 English and about 25 hours a month are required",
+        "Meeting format is not stated in the Terms of Reference; weekly meetings fall in European working hours"
+      ],
+      "benefits": [],
+      "action": "Read the 2027-2028 Terms of Reference on the WFF Youth Policy Board page and confirm the deadline on the application form before applying.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-10-26",
+      "notes": "The ToR text contains a typo ('For the 2026–2027 term' in the thematic duties section); the cohort is 2027-2028.",
+      "archive_id": "wff-youth-policy-board-2027-2028@2026-11-30",
+      "archived_on": "2026-12-16"
     }
   ]
 }
