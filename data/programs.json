@@ -478,7 +478,7 @@
       "recurring": false,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Unpaid",
       "funding_details": [
         "AU: \"AU does not provide any financial support or cover any costs for living expenses during the assignment for interns.\"",
@@ -2374,7 +2374,7 @@
       "recurring": false,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "FAO: \"FAO provides a monthly stipend to interns if they are not sponsored by sending universities or other entities.\" No amount is stated.",
@@ -2487,7 +2487,7 @@
       "recurring": false,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Unpaid",
       "funding_details": [
         "'FAO does not provide any remuneration to volunteers.'"
@@ -6031,7 +6031,7 @@
       "recurring": false,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Unpaid",
       "funding_details": [
         "UNESCO: \"UNESCO does not remunerate interns. There is no compensation, financial or otherwise for internship assignments.\"",
@@ -6151,7 +6151,7 @@
       "recurring": false,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "UNFPA: \"Interns who do not receive financial support from an outside party (such as an academic institution, university, government) are eligible to receive a stipend as a contribution towards living expenses.\" No amount is stated; it depends on the place of work.",
@@ -6252,7 +6252,7 @@
       "recurring": false,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "UNFPA: \"Interns who do not receive financial support from an outside party (such as an academic institution, university, government) are eligible to receive a stipend as a contribution towards living expenses.\" No amount is stated; it depends on the place of work.",
@@ -8025,5 +8025,5 @@
       "notes": ""
     }
   ],
-  "status_computed_on": "2026-12-16"
+  "status_computed_on": "2026-12-17"
 }

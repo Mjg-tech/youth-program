@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-16T16:18:08Z",
+  "last_refresh": "2026-12-17T11:54:01Z",
   "counts": {
     "total": 71,
     "archived": 44,
     "by_status": {
-      "OPEN": 18,
-      "CLOSING SOON": 2,
+      "OPEN": 12,
+      "CLOSING SOON": 8,
       "UPCOMING": 37,
       "DEADLINE PASSED": 1,
       "ROLLING": 5,
@@ -36,27 +36,28 @@
   "deadline_buckets": {
     "30": [
       "african-leadership-academy-class-of-2027",
-      "african-union-commission-internship-programme-2026",
       "earth-prize-2027",
+      "green-institute-officially-green-fellowship-2027"
+    ],
+    "14": [
+      "african-union-commission-internship-programme-2026",
       "fao-regional-office-africa-internship-2027",
       "fao-regional-volunteer-programme-2027",
-      "green-institute-officially-green-fellowship-2027",
       "unesco-internship-programme",
       "unfpa-global-internship-roster-2026",
       "unfpa-supply-chain-internship-roster-2026-copenhagen"
     ],
-    "14": [],
     "7": [],
-    "3": [
+    "3": [],
+    "1": [
       "allianz-social-shifters-movenow-challenge-2026",
       "internet-society-fellowship-2027"
-    ],
-    "1": []
+    ]
   },
   "watch": {
     "checked": 59,
-    "ok": 57,
-    "blocked_or_unreachable": 2,
+    "ok": 56,
+    "blocked_or_unreachable": 3,
     "dead": 0
   },
   "flags": [
@@ -81,7 +82,7 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-12-14",
+      "since": "2026-12-17",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
