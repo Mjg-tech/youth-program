@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "programs": [
     {
       "id": "koica-youth-leaders-programme-2026-2027",
@@ -5042,6 +5042,138 @@
       "notes": "The ToR text contains a typo ('For the 2026–2027 term' in the thematic duties section); the cohort is 2027-2028.",
       "archive_id": "wff-youth-policy-board-2027-2028@2026-11-30",
       "archived_on": "2026-12-16"
+    },
+    {
+      "id": "mcw-global-young-leaders-fellowship-2027",
+      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
+      "organization": "MCW Global (Miracle Corners of the World)",
+      "overview": "A year-long leadership fellowship for 18- to 26-year-olds from anywhere in the world with a community project in education, health or economic security: a one-month online needs assessment, ten days of training in New York and Burlington, Vermont (20 to 29 July 2027), then ten months of mentored project work from home.",
+      "category": [
+        "Fellowship",
+        "Leadership",
+        "Training"
+      ],
+      "audience": [
+        "university-student",
+        "recent-graduate",
+        "young-professional",
+        "any-adult"
+      ],
+      "country": "United States",
+      "city": "New York and Burlington, Vermont",
+      "location_type": "Abroad outside Africa",
+      "delivery_mode": "Hybrid",
+      "program_dates": "Community needs assessment June-July 2027; in-person training 20-29 July 2027 (New York, New York, and Burlington, Vermont); fellowship July 2027 to July 2028",
+      "duration": "One year",
+      "application_deadline": "2026-12-03",
+      "deadline_utc": "2026-12-04T04:59:00Z",
+      "deadline_text": "\"Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)\"; applications opened 5 November 2026; first-round decisions 21 December 2026; second-round application closes 8 January 2027 (MCW Global page, read 9 November 2026).",
+      "deadline_timezone": "America/New_York",
+      "opens_on": "2026-11-05",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Substantially Funded",
+      "funding_details": [
+        "\"Costs Covered by MCW\": international economy flights, housing from the evening of 19 July to 29 July 2027, three meals a day from 20 to 29 July, round-trip travel New York-Burlington, public transport to and from the New York airports.",
+        "\"Cost Not Covered by MCW\": passport fees, visa fees, in-country costs (travel to the airport, extra baggage).",
+        "Accepted participants pay a USD 100 deposit by 16 March 2027, refunded in full in July 2027 after completing the in-person programme.",
+        "Aggregators call it \"Fully Funded\"; MCW's own page lists the costs it covers and does not use that phrase."
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Not specified",
+        "flight": "Covered",
+        "accommodation": "Covered",
+        "meals": "Covered",
+        "visa": "Not covered",
+        "insurance": "Not covered",
+        "local_transport": "Partially covered"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": true,
+      "meals_funded": true,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "application_fee": "Fee required",
+      "participation_fee": "No fee to apply. Accepted participants must pay a USD 100 \"deposit fee\" by 16 March 2027, refunded in full in July 2027 after completing the in-person programme; USD 50 is deducted if a requested room in New York is not used",
+      "stipend": "None mentioned",
+      "age_min": 18,
+      "age_max": 26,
+      "age_requirement": "18 to 26 at the start of the programme (1 June 2027)",
+      "experience_level": "None required",
+      "experience_requirement": "No work experience asked for; applicants must show commitment to their community and identify a community issue",
+      "education_requirement": "None stated",
+      "nationality_requirements": [
+        "\"open to all young people between 18 – 26 from all over the world\"; must be eligible for the visa and travel documents"
+      ],
+      "drc_eligible": "Yes",
+      "language_requirement": "Fluent written and spoken English; the application, CV and recommendation letters must be in English",
+      "eligibility": [
+        "Aged 18 to 26 on 1 June 2027",
+        "Commitment to your community and an issue in education, health or economic security you want to address",
+        "Fluent written and spoken English",
+        "Able to do the needs assessment in June, attend the 10-day programme in July and work on the project for a year",
+        "Regular e-mail and Internet access",
+        "Eligible for the necessary visa and travel documents"
+      ],
+      "other_requirements": [],
+      "documents_required": [
+        "Online application with short essays",
+        "One-page CV",
+        "Two letters of recommendation (not from friends or family)"
+      ],
+      "application_process": [
+        "Apply online by 3 December 2026, 11:59 PM New York time",
+        "21 December 2026: first-round decisions; shortlisted candidates complete a second-round application by 8 January 2027",
+        "3-16 February 2027: interviews with alumni; 23 February 2027: acceptances",
+        "16 March 2027: U.S. visa interview date and the USD 100 deposit due"
+      ],
+      "official_application_url": "https://applicant.mcwglobal.org/apply/2027-mentee-call-young-leaders-fellowship",
+      "official_information_url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+      "source_url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "MCW Global: 2027 Young Leaders Fellowship, applications open (read 9 November 2026)",
+          "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+          "type": "Official"
+        },
+        {
+          "label": "MCW Global application portal linked from the official page (showed a browser security check to an automated reader on 9 November 2026)",
+          "url": "https://applicant.mcwglobal.org/apply/2027-mentee-call-young-leaders-fellowship",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunities for Africans listing that led to the official page (read 9 November 2026)",
+          "url": "https://www.opportunitiesforafricans.com/the-mcw-globals-young-leaders-fellowship-2027/",
+          "type": "Aggregator"
+        }
+      ],
+      "potential_issues": [
+        "A USD 100 deposit is due after acceptance (refundable after completing the in-person programme)",
+        "Visa and passport fees are not covered, and a U.S. visa is needed",
+        "Medical care costs during the programme are the participant's responsibility",
+        "Flights are no longer provided if the visa arrives less than a month before the programme because the participant applied late"
+      ],
+      "benefits": [
+        "Leadership training in New York and Vermont",
+        "A year of mentoring by fellowship alumni",
+        "Economy flights, housing and meals during the in-person programme"
+      ],
+      "action": "Read MCW Global's page, including the costs section, and apply online before 11:59 PM New York time on 3 December 2026.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-11-09",
+      "notes": "",
+      "archive_id": "mcw-global-young-leaders-fellowship-2027@2026-12-03",
+      "archived_on": "2026-12-18"
     }
   ]
 }

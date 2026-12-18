@@ -3963,17 +3963,17 @@
       "delivery_mode": "Hybrid",
       "program_dates": "Community needs assessment June-July 2027; in-person training 20-29 July 2027 (New York, New York, and Burlington, Vermont); fellowship July 2027 to July 2028",
       "duration": "One year",
-      "application_deadline": "2026-12-03",
-      "deadline_utc": "2026-12-04T04:59:00Z",
-      "deadline_text": "\"Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)\"; applications opened 5 November 2026; first-round decisions 21 December 2026; second-round application closes 8 January 2027 (MCW Global page, read 9 November 2026).",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "Last cycle closed on 2026-12-03. Next cycle not announced yet.",
       "deadline_timezone": "America/New_York",
-      "opens_on": "2026-11-05",
+      "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-03.",
+      "last_cycle_deadline": "2026-12-03",
+      "status": "UPCOMING",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "\"Costs Covered by MCW\": international economy flights, housing from the evening of 19 July to 29 July 2027, three meals a day from 20 to 29 July, round-trip travel New York-Burlington, public transport to and from the New York airports.",
@@ -4037,7 +4037,7 @@
       "source_url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "MCW Global: 2027 Young Leaders Fellowship, applications open (read 9 November 2026)",
@@ -4069,7 +4069,7 @@
       "action": "Read MCW Global's page, including the costs section, and apply online before 11:59 PM New York time on 3 December 2026.",
       "last_verified": "2026-11-09",
       "date_discovered": "2026-11-09",
-      "notes": ""
+      "notes": "[auto 2026-12-18] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens."
     },
     {
       "id": "ned-hurford-youth-fellows-2027",
@@ -8025,5 +8025,5 @@
       "notes": ""
     }
   ],
-  "status_computed_on": "2026-12-17"
+  "status_computed_on": "2026-12-18"
 }

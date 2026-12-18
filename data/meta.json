@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-17T11:54:01Z",
+  "last_refresh": "2026-12-18T11:35:55Z",
   "counts": {
     "total": 71,
-    "archived": 44,
+    "archived": 45,
     "by_status": {
       "OPEN": 12,
       "CLOSING SOON": 8,
-      "UPCOMING": 37,
-      "DEADLINE PASSED": 1,
+      "UPCOMING": 38,
+      "DEADLINE PASSED": 0,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -25,8 +25,8 @@
       "Funding Unclear": 38
     },
     "by_verification": {
-      "VERIFIED": 21,
-      "PARTIALLY VERIFIED": 41,
+      "VERIFIED": 20,
+      "PARTIALLY VERIFIED": 42,
       "NEEDS VERIFICATION": 9
     },
     "in_kinshasa": 17,
@@ -56,8 +56,8 @@
   },
   "watch": {
     "checked": 59,
-    "ok": 56,
-    "blocked_or_unreachable": 3,
+    "ok": 55,
+    "blocked_or_unreachable": 4,
     "dead": 0
   },
   "flags": [
@@ -82,7 +82,7 @@
     {
       "id": "eu-delegation-drc-subsidised-traineeship",
       "type": "source_changed",
-      "since": "2026-12-17",
+      "since": "2026-12-18",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {

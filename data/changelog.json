@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-18",
+      "id": "mcw-global-young-leaders-fellowship-2027",
+      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
+      "field": "(cycle closed)",
+      "old": "2026-12-03",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-16",
       "id": "alu-mastercard-foundation-scholars-january-2027",
       "title": "African Leadership University (ALU) Rwanda: Mastercard Foundation Scholars Program, January 2027 intake",
@@ -4562,23 +4570,6 @@
       "field": "program_dates",
       "old": "Unknown / Not specified",
       "new": "Selection October 2026, tests and interviews November 2026, start January 2027"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "engen-drc-jeunes-talents",
-      "title": "Jeunes Talents Engen DRC (Kinshasa and Grand Katanga)",
-      "field": "eligibility",
-      "old": [
-        "Recent graduates",
-        "Bac+5 required",
-        "Degree obtained less than two years ago"
-      ],
-      "new": [
-        "At most 28 years old",
-        "Bac+5 or equivalent with at least 65%, obtained within the last two years",
-        "Bilingual English and French",
-        "Based in Kinshasa or Grand Katanga"
-      ]
     }
   ]
 }
