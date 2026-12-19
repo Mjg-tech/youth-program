@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-18T11:35:55Z",
+  "last_refresh": "2026-12-19T10:58:51Z",
   "counts": {
     "total": 71,
     "archived": 45,
     "by_status": {
       "OPEN": 12,
-      "CLOSING SOON": 8,
+      "CLOSING SOON": 6,
       "UPCOMING": 38,
-      "DEADLINE PASSED": 0,
+      "DEADLINE PASSED": 2,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -49,15 +49,12 @@
     ],
     "7": [],
     "3": [],
-    "1": [
-      "allianz-social-shifters-movenow-challenge-2026",
-      "internet-society-fellowship-2027"
-    ]
+    "1": []
   },
   "watch": {
     "checked": 59,
-    "ok": 55,
-    "blocked_or_unreachable": 4,
+    "ok": 56,
+    "blocked_or_unreachable": 3,
     "dead": 0
   },
   "flags": [
