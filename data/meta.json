@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-23T12:39:02Z",
+  "last_refresh": "2026-12-24T12:45:54Z",
   "counts": {
     "total": 71,
     "archived": 45,
     "by_status": {
-      "OPEN": 12,
-      "CLOSING SOON": 6,
+      "OPEN": 11,
+      "CLOSING SOON": 7,
       "UPCOMING": 38,
       "DEADLINE PASSED": 2,
       "ROLLING": 5,
@@ -36,10 +36,12 @@
   "deadline_buckets": {
     "30": [
       "african-leadership-academy-class-of-2027",
-      "earth-prize-2027",
-      "green-institute-officially-green-fellowship-2027"
+      "earth-prize-2027"
     ],
     "14": [
+      "green-institute-officially-green-fellowship-2027"
+    ],
+    "7": [
       "african-union-commission-internship-programme-2026",
       "fao-regional-office-africa-internship-2027",
       "fao-regional-volunteer-programme-2027",
@@ -47,7 +49,6 @@
       "unfpa-global-internship-roster-2026",
       "unfpa-supply-chain-internship-roster-2026-copenhagen"
     ],
-    "7": [],
     "3": [],
     "1": []
   },
