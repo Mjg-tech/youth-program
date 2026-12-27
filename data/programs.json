@@ -1742,7 +1742,7 @@
       "recurring": false,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Free",
       "funding_details": [
         "The Earth Prize rules: \"Registration for The Earth Prize is free of charge. No purchase is necessary to enter or to win.\"",
@@ -8025,5 +8025,5 @@
       "notes": ""
     }
   ],
-  "status_computed_on": "2026-12-26"
+  "status_computed_on": "2026-12-27"
 }

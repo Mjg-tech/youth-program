@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-26T11:54:42Z",
+  "last_refresh": "2026-12-27T12:02:47Z",
   "counts": {
     "total": 71,
     "archived": 45,
     "by_status": {
-      "OPEN": 11,
-      "CLOSING SOON": 7,
+      "OPEN": 10,
+      "CLOSING SOON": 8,
       "UPCOMING": 38,
       "DEADLINE PASSED": 2,
       "ROLLING": 5,
@@ -35,10 +35,10 @@
   },
   "deadline_buckets": {
     "30": [
-      "african-leadership-academy-class-of-2027",
-      "earth-prize-2027"
+      "african-leadership-academy-class-of-2027"
     ],
     "14": [
+      "earth-prize-2027",
       "green-institute-officially-green-fellowship-2027"
     ],
     "7": [
