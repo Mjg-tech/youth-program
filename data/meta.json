@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-27T12:02:47Z",
+  "last_refresh": "2026-12-28T14:48:37Z",
   "counts": {
     "total": 71,
     "archived": 45,
@@ -41,7 +41,8 @@
       "earth-prize-2027",
       "green-institute-officially-green-fellowship-2027"
     ],
-    "7": [
+    "7": [],
+    "3": [
       "african-union-commission-internship-programme-2026",
       "fao-regional-office-africa-internship-2027",
       "fao-regional-volunteer-programme-2027",
@@ -49,13 +50,12 @@
       "unfpa-global-internship-roster-2026",
       "unfpa-supply-chain-internship-roster-2026-copenhagen"
     ],
-    "3": [],
     "1": []
   },
   "watch": {
     "checked": 59,
-    "ok": 56,
-    "blocked_or_unreachable": 3,
+    "ok": 55,
+    "blocked_or_unreachable": 4,
     "dead": 0
   },
   "flags": [
