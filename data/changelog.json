@@ -2,6 +2,22 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2027-01-02",
+      "id": "allianz-social-shifters-movenow-challenge-2026",
+      "title": "Allianz x Social Shifters MoveNow Social Innovation Challenge 2026",
+      "field": "(archived)",
+      "old": "2026-12-18",
+      "new": "archive"
+    },
+    {
+      "date": "2027-01-02",
+      "id": "internet-society-fellowship-2027",
+      "title": "Internet Society Fellowship Program 2027",
+      "field": "(cycle closed)",
+      "old": "2026-12-18",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-18",
       "id": "mcw-global-young-leaders-fellowship-2027",
       "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
@@ -4554,22 +4570,6 @@
       "field": "program_dates",
       "old": "25 to 27 November 2026",
       "new": "25 to 27 November 2026, Kigali (eighth edition, theme 'Shape the Generational Mission')"
-    },
-    {
-      "date": "2026-10-05",
-      "id": "engen-drc-jeunes-talents",
-      "title": "Jeunes Talents Engen DRC (Kinshasa and Grand Katanga)",
-      "field": "deadline_text",
-      "old": "The 2026 call closed on 30 September 2026.",
-      "new": "The 2026 call ran from 1 August to 30 September 2026 (Engen DRC page, read 5 October 2026)."
-    },
-    {
-      "date": "2026-10-05",
-      "id": "engen-drc-jeunes-talents",
-      "title": "Jeunes Talents Engen DRC (Kinshasa and Grand Katanga)",
-      "field": "program_dates",
-      "old": "Unknown / Not specified",
-      "new": "Selection October 2026, tests and interviews November 2026, start January 2027"
     }
   ]
 }

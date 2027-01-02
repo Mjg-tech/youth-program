@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2027-01-01T13:56:08Z",
+  "last_refresh": "2027-01-02T12:36:49Z",
   "counts": {
-    "total": 71,
-    "archived": 45,
+    "total": 70,
+    "archived": 47,
     "by_status": {
       "OPEN": 10,
       "CLOSING SOON": 3,
-      "UPCOMING": 37,
-      "DEADLINE PASSED": 8,
+      "UPCOMING": 38,
+      "DEADLINE PASSED": 6,
       "ROLLING": 5,
       "DATE UNKNOWN": 8
     },
@@ -22,19 +22,20 @@
       "Free": 8,
       "Unpaid": 3,
       "Self Funded": 0,
-      "Funding Unclear": 38
+      "Funding Unclear": 37
     },
     "by_verification": {
-      "VERIFIED": 20,
-      "PARTIALLY VERIFIED": 42,
+      "VERIFIED": 18,
+      "PARTIALLY VERIFIED": 43,
       "NEEDS VERIFICATION": 9
     },
     "in_kinshasa": 17,
-    "remote": 17,
+    "remote": 16,
     "fee_required": 3
   },
   "deadline_buckets": {
     "30": [
+      "st-gallen-global-ideas-competition-2027",
       "wff-young-scientists-group-2027-2029"
     ],
     "14": [
@@ -48,9 +49,9 @@
     "1": []
   },
   "watch": {
-    "checked": 59,
-    "ok": 55,
-    "blocked_or_unreachable": 4,
+    "checked": 58,
+    "ok": 53,
+    "blocked_or_unreachable": 5,
     "dead": 0
   },
   "flags": [
@@ -124,6 +125,12 @@
       "id": "cmu-africa-ai-certificate-2027",
       "type": "source_changed",
       "since": "2026-11-18",
+      "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
+    },
+    {
+      "id": "green-institute-officially-green-fellowship-2027",
+      "type": "source_changed",
+      "since": "2027-01-02",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
